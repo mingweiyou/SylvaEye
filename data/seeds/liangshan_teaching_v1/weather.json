@@ -1,0 +1,11 @@
+{
+  "observed_at": "2026-01-01T00:00:00Z",
+  "temperature_c": 18,
+  "relative_humidity_pct": 55,
+  "wind_speed_mps": 3,
+  "precipitation_mm": 0,
+  "gust_mps": 5,
+  "is_thunderstorm": false,
+  "source": "teaching_example",
+  "fetched_at": "2026-01-01T00:00:00Z"
+}

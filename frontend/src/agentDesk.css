@@ -1,0 +1,39 @@
+.agentDesk,#providerDialog {color:#183e37;font-size:14px;line-height:1.55}
+.agentHeading,.agentActions,.examples {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.agentHeading {justify-content:space-between;margin:12px 0}
+.agentHeading h3 {margin:0;font-size:16px}
+.agentDesk button,.agentHeading button,#providerDialog button {font-size:13px;padding:8px 12px}
+.agentDesk label,#providerDialog label {display:block;margin:12px 0 6px;font-size:14px;font-weight:600}
+#instruction {display:block;width:100%;box-sizing:border-box;min-height:66px;resize:vertical;padding:10px;border:1px solid #c1d7ce;border-radius:8px;font:inherit;color:#153a33}
+.agentDesk .examples {margin:9px 0 16px;gap:6px}
+.agentDesk .examples button {font-size:12px;color:#255747;background:#eff6f2;padding:5px 9px;border:1px solid transparent}
+.agentDesk .examples button:hover {border-color:#247966}
+.agentActions>* {flex:1;min-width:130px}
+.agentActions #agentMode {margin:0}
+.deskModes {display:flex;gap:3px;border-radius:9px;background:#edf4f0;padding:3px}
+.deskModes button {padding:6px 12px;border:none;background:transparent;color:#285747}
+.deskModes button[aria-pressed=true],#sendChat {background:#106957;color:white}
+#chatLog:not(:empty) {display:flex;flex-direction:column;gap:9px;max-height:min(36vh,360px);overflow:auto;padding:10px;border:1px solid #d5e5dd;background:#f8fbf9;border-radius:10px}
+#chatLog p {margin:0;padding:9px 12px;max-width:90%;font-size:14px;border-radius:10px;white-space:pre-wrap;align-self:flex-start}
+#chatLog .chatMe {align-self:flex-end;color:white;background:#106957}
+#chatLog .chatAI {background:#e6f2ec;color:#143d32}
+#chatLog .chatError {background:#fff0e4;color:#8e360a}
+#chatActions p,#switchHint {font-size:12px;color:#49695e}
+.agentDesk p,#providerDialog p {font-size:13px;line-height:1.6;margin:6px 0;overflow-wrap:anywhere}
+#providerState,#chatState {color:#12604e;font-weight:600;margin-top:10px}
+#callSummary {margin:14px 0;padding:14px 16px;background:#eef7f3;border:1px solid #cbe5d9;border-radius:12px;overflow-wrap:anywhere}
+#callSummary strong {font-size:16px}
+#callSummary.caution {background:#fff6e6;border-color:#efd8ad;color:#82420d}
+#callSummary button {margin-top:8px;width:100%}
+#callLog {margin-top:14px}
+#callRows {max-height:350px;overflow:auto}
+#callRows details {font-variant-numeric:tabular-nums;overflow-wrap:anywhere;padding:10px 0}
+#callRows summary {font-size:13px;cursor:pointer}
+#callLog .examples {margin-bottom:0}
+#history,#ticket,#evidenceReview {overflow-wrap:anywhere}
+#providerDialog {width:min(460px,92vw);box-sizing:border-box;padding:22px 26px;border:1px solid #c5dad1;border-radius:16px;box-shadow:0 16px 60px #052e252b}
+#providerDialog::backdrop {background:rgba(5,35,31,.5)}
+#providerDialog .agentHeading {margin-top:0}
+#providerDialog input {display:block;width:100%;margin:4px 0 12px;box-sizing:border-box}
+#providerDialog #saveProvider {background:#106957;color:white}
+#providerDialog #testNote {color:#85500f;font-weight:600;margin:14px 0}

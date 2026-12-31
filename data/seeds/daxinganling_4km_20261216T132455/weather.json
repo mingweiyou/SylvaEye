@@ -1,0 +1,1 @@
+{"observed_at": "2026-12-16T13:15:00Z", "temperature_c": -21.8, "relative_humidity_pct": 71.0, "wind_speed_mps": 1.1388888888888888, "wind_direction_deg": 268.0, "precipitation_mm": 0.0, "gust_mps": 2.111111111111111, "consecutive_dry_days": 10, "source": "open_meteo", "fetched_at": "2026-12-16T13:24:55.413349Z", "is_thunderstorm": false}

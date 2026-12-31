@@ -1,0 +1,53 @@
+{
+  "test": "independent loopback Chrome, not platform",
+  "result": {
+    "get": "/api/v1/patrol/plan",
+    "status": 200,
+    "count": 3,
+    "health": 200,
+    "post": "/api/v1/patrol/plan",
+    "rejected": 422,
+    "reason": "VALIDATION_ERROR"
+  },
+  "checks": [
+    {
+      "source": "本地跨端口",
+      "method": "GET",
+      "path": "/openapi.json",
+      "status": 200,
+      "request_body": null,
+      "seq": 22,
+      "time": "2026-12-18T10:21:34.010516+00:00"
+    },
+    {
+      "source": "本地跨端口",
+      "method": "GET",
+      "path": "/api/v1/health",
+      "status": 200,
+      "request_body": null,
+      "seq": 23,
+      "time": "2026-12-18T10:21:34.017420+00:00"
+    },
+    {
+      "source": "本地跨端口",
+      "method": "GET",
+      "path": "/api/v1/patrol/plan",
+      "status": 200,
+      "request_body": null,
+      "rows": 3,
+      "seq": 24,
+      "time": "2026-12-18T10:21:34.047272+00:00"
+    },
+    {
+      "source": "本地跨端口",
+      "method": "POST",
+      "path": "/api/v1/patrol/plan",
+      "status": 422,
+      "code": "VALIDATION_ERROR",
+      "empty_object": true,
+      "request_body": {},
+      "seq": 26,
+      "time": "2026-12-18T10:21:34.053098+00:00"
+    }
+  ]
+}

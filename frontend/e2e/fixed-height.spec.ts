@@ -1,0 +1,37 @@
+import { test, expect } from "@playwright/test";
+
+test("Liangshan fixed altitude stays a diagnostic until the user requests terrain following", async ({page}) => {
+  const errors: string[] = [];
+  page.on("pageerror", e => errors.push(e.message));
+  await page.setViewportSize({width:1440,height:1000});
+  await page.goto("/");
+  await expect(page.locator("#region")).toContainText("凉山");
+  await page.locator("#tab1").click();
+  await page.locator("#flight").selectOption("fixed_altitude");
+  await expect(page.locator("#heightLabel")).toHaveText("起点离地高度");
+  const plan = page.locator("#plan");
+  const result = page.locator("#fixedResult");
+  const response = page.waitForResponse(r => r.url().endsWith("/patrol/plan") && r.request().method() === "POST");
+  await plan.click();
+  expect((await response).status()).toBe(422);
+  await expect(result).toContainText("189.24 m");
+  await expect(result).toContainText("超过上限 9.24 m");
+  await expect(result).toContainText("未创建任务");
+  await expect(page.locator("#error")).toBeEmpty();
+  await expect(page.locator("#replay")).toBeHidden();
+  await expect(page.locator("#fixedPin")).toBeVisible();
+  await expect(result.locator("svg")).toBeVisible();
+  await page.screenshot({path:"test-results/fixed-height.png",fullPage:true});
+  await page.locator("#agl").fill("110");
+  await expect(result).toBeEmpty();
+  await expect(page.locator("#fixedPin")).toHaveCount(0);
+  await page.locator("#agl").fill("100");
+  await plan.click();
+  await page.locator("#tryTerrain").click();
+  await expect(page.locator("#flight")).toHaveValue("terrain_following");
+  await expect(page.locator("#result")).toContainText("仿真航线可用");
+  await expect(page.locator("#profilePlot svg")).toBeVisible();
+  await expect(result).toBeEmpty();
+  await expect(page.locator("#fixedPin")).toHaveCount(0);
+  expect(errors).toEqual([]);
+});

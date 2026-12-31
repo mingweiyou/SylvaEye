@@ -1,0 +1,55 @@
+{
+  "result": [
+    "🟢 本机接口活体检测全部通过 · 127.0.0.1:8000",
+    "🕒 2026-12-18T12:06:26+08:00",
+    "在线路由：35 条",
+    "GET /api/v1/patrol/plan → HTTP 200 (3 条记录)",
+    "破坏性 POST {} → HTTP 422",
+    "契约路由覆盖：100%"
+  ],
+  "page": "专题8 Step 4",
+  "records": [
+    {
+      "source": "外部页面",
+      "method": "GET",
+      "path": "/openapi.json",
+      "group": "51ca1a4ee1a9d2a7",
+      "status": 200,
+      "request_body": null,
+      "seq": 29,
+      "time": "2026-12-18T12:06:22.539348+08:00"
+    },
+    {
+      "source": "外部页面",
+      "method": "GET",
+      "path": "/api/v1/patrol/plan",
+      "group": "51ca1a4ee1a9d2a7",
+      "status": 200,
+      "request_body": null,
+      "rows": 3,
+      "seq": 30,
+      "time": "2026-12-18T12:06:22.572575+08:00"
+    },
+    {
+      "source": "外部页面",
+      "method": "OPTIONS",
+      "path": "/api/v1/patrol/plan",
+      "group": "51ca1a4ee1a9d2a7",
+      "status": 200,
+      "seq": 31,
+      "time": "2026-12-18T12:06:22.574881+08:00"
+    },
+    {
+      "source": "外部页面",
+      "method": "POST",
+      "path": "/api/v1/patrol/plan",
+      "group": "51ca1a4ee1a9d2a7",
+      "status": 422,
+      "code": "VALIDATION_ERROR",
+      "empty_object": true,
+      "request_body": {},
+      "seq": 32,
+      "time": "2026-12-18T12:06:22.577824+08:00"
+    }
+  ]
+}

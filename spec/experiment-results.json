@@ -1,0 +1,440 @@
+{
+  "system": "Windows",
+  "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "python": "3.13.7",
+  "agl_m": 100,
+  "per_aircraft_wh": 480,
+  "sites": [
+    {
+      "snapshot": "liangshan_4km_20261216",
+      "firms": 0,
+      "road_status": "SAFE_ROUTE_FOUND",
+      "response_ms": 67.4,
+      "trials": [
+        {
+          "strategy": "uniform_single",
+          "count": 1,
+          "relay": false,
+          "agl_m": 100,
+          "high_risk_coverage": 0.21068249258160238,
+          "direct_los_rate": 1.0,
+          "los_pass_rate": 1.0,
+          "min_remaining_wh": 321.32557177578224,
+          "total_energy_wh": 278.6744282242172,
+          "relay_hover_wh": 0.0,
+          "fleet_energy_wh": 278.6744282242172,
+          "usable": true,
+          "excluded_candidates": 7,
+          "elapsed_ms": 137.0
+        },
+        {
+          "strategy": "uniform_single",
+          "count": 2,
+          "relay": false,
+          "agl_m": 100,
+          "high_risk_coverage": 0.3323442136498516,
+          "direct_los_rate": 1.0,
+          "los_pass_rate": 1.0,
+          "min_remaining_wh": 297.056410376912,
+          "total_energy_wh": 571.3150849033067,
+          "relay_hover_wh": 0.0,
+          "fleet_energy_wh": 571.3150849033067,
+          "usable": true,
+          "excluded_candidates": 40,
+          "elapsed_ms": 227.1
+        },
+        {
+          "strategy": "risk_weighted_multi",
+          "count": 1,
+          "relay": false,
+          "agl_m": 100,
+          "high_risk_coverage": 0.6231454005934718,
+          "direct_los_rate": 1.0,
+          "los_pass_rate": 1.0,
+          "min_remaining_wh": 287.0578510773668,
+          "total_energy_wh": 312.9421489226331,
+          "relay_hover_wh": 0.0,
+          "fleet_energy_wh": 312.9421489226331,
+          "usable": true,
+          "excluded_candidates": 4,
+          "elapsed_ms": 59.1
+        },
+        {
+          "strategy": "risk_weighted_multi",
+          "count": 2,
+          "relay": false,
+          "agl_m": 100,
+          "high_risk_coverage": 0.9169139465875371,
+          "direct_los_rate": 1.0,
+          "los_pass_rate": 1.0,
+          "min_remaining_wh": 268.95719355197053,
+          "total_energy_wh": 647.4974500648428,
+          "relay_hover_wh": 0.0,
+          "fleet_energy_wh": 647.4974500648428,
+          "usable": true,
+          "excluded_candidates": 19,
+          "elapsed_ms": 114.1
+        },
+        {
+          "strategy": "risk_weighted_multi",
+          "count": 2,
+          "relay": true,
+          "agl_m": 100,
+          "high_risk_coverage": 0.9169139465875371,
+          "direct_los_rate": 0.94141689373297,
+          "los_pass_rate": 1.0,
+          "min_remaining_wh": 268.95719355197053,
+          "total_energy_wh": 647.1879976933415,
+          "relay_hover_wh": 175.7734454160485,
+          "fleet_energy_wh": 822.96144310939,
+          "usable": true,
+          "excluded_candidates": 0,
+          "elapsed_ms": 126.7
+        }
+      ],
+      "planning": {
+        "n": 10,
+        "median_ms": 127.0,
+        "p95_nearest_rank_ms": 129.3,
+        "samples_ms": [
+          126.9,
+          125.1,
+          126.9,
+          127.6,
+          129.3,
+          127.1,
+          126.7,
+          126.0,
+          127.2,
+          128.2
+        ]
+      },
+      "spread_and_roads": {
+        "n": 10,
+        "median_ms": 64.0,
+        "p95_nearest_rank_ms": 77.2,
+        "samples_ms": [
+          65.3,
+          64.0,
+          77.2,
+          63.9,
+          64.1,
+          63.7,
+          64.0,
+          63.9,
+          63.9,
+          65.2
+        ]
+      }
+    },
+    {
+      "snapshot": "tianmushan_4km_20261216T132428",
+      "firms": 0,
+      "road_status": "SAFE_ROUTE_FOUND",
+      "response_ms": 40.8,
+      "trials": [
+        {
+          "strategy": "uniform_single",
+          "count": 1,
+          "relay": false,
+          "agl_m": 100,
+          "high_risk_coverage": 0.1863905325443787,
+          "direct_los_rate": 1.0,
+          "los_pass_rate": 1.0,
+          "min_remaining_wh": 330.9421343542972,
+          "total_energy_wh": 269.05786564570235,
+          "relay_hover_wh": 0.0,
+          "fleet_energy_wh": 269.05786564570235,
+          "usable": true,
+          "excluded_candidates": 199,
+          "elapsed_ms": 142.9
+        },
+        {
+          "strategy": "uniform_single",
+          "count": 2,
+          "relay": false,
+          "agl_m": 100,
+          "high_risk_coverage": 0.17455621301775148,
+          "direct_los_rate": 1.0,
+          "los_pass_rate": 1.0,
+          "min_remaining_wh": 304.47676154124656,
+          "total_energy_wh": 340.99701990457083,
+          "relay_hover_wh": 0.0,
+          "fleet_energy_wh": 340.99701990457083,
+          "usable": true,
+          "excluded_candidates": 801,
+          "elapsed_ms": 443.2
+        },
+        {
+          "strategy": "risk_weighted_multi",
+          "count": 1,
+          "relay": false,
+          "agl_m": 100,
+          "high_risk_coverage": 0.5177514792899408,
+          "direct_los_rate": 1.0,
+          "los_pass_rate": 1.0,
+          "min_remaining_wh": 275.3133450103167,
+          "total_energy_wh": 324.68665498968323,
+          "relay_hover_wh": 0.0,
+          "fleet_energy_wh": 324.68665498968323,
+          "usable": true,
+          "excluded_candidates": 118,
+          "elapsed_ms": 109.2
+        },
+        {
+          "strategy": "risk_weighted_multi",
+          "count": 2,
+          "relay": false,
+          "agl_m": 100,
+          "high_risk_coverage": 0.6035502958579881,
+          "direct_los_rate": 1.0,
+          "los_pass_rate": 1.0,
+          "min_remaining_wh": 255.48572655227252,
+          "total_energy_wh": 491.3300836728014,
+          "relay_hover_wh": 0.0,
+          "fleet_energy_wh": 491.3300836728014,
+          "usable": true,
+          "excluded_candidates": 428,
+          "elapsed_ms": 280.6
+        },
+        {
+          "strategy": "risk_weighted_multi",
+          "count": 2,
+          "relay": true,
+          "agl_m": 100,
+          "high_risk_coverage": 0.8757396449704142,
+          "direct_los_rate": 0.6863985539990962,
+          "los_pass_rate": 0.6863985539990962,
+          "min_remaining_wh": 254.81761976815582,
+          "total_energy_wh": 689.0808412944648,
+          "relay_hover_wh": 0.0,
+          "fleet_energy_wh": 689.0808412944648,
+          "usable": false,
+          "excluded_candidates": 0,
+          "elapsed_ms": 159.2
+        }
+      ],
+      "separate_altitude_trial": {
+        "agl_m": 150,
+        "usable": true,
+        "coverage": 0.9408284023668639,
+        "relay": "RELAY_TWO_HOP_CLEAR"
+      },
+      "planning": {
+        "n": 10,
+        "median_ms": 157.45,
+        "p95_nearest_rank_ms": 159.7,
+        "samples_ms": [
+          158.2,
+          155.2,
+          157.6,
+          157.3,
+          155.3,
+          159.7,
+          158.7,
+          159.1,
+          156.2,
+          156.6
+        ]
+      },
+      "spread_and_roads": {
+        "n": 10,
+        "median_ms": 40.650000000000006,
+        "p95_nearest_rank_ms": 41.3,
+        "samples_ms": [
+          40.9,
+          40.8,
+          40.3,
+          40.7,
+          40.1,
+          40.6,
+          40.3,
+          40.5,
+          40.9,
+          41.3
+        ]
+      }
+    },
+    {
+      "snapshot": "daxinganling_4km_20261216T132455",
+      "firms": 0,
+      "road_status": "SAFE_ROUTE_FOUND",
+      "response_ms": 3.9,
+      "trials": [
+        {
+          "strategy": "uniform_single",
+          "count": 1,
+          "relay": false,
+          "agl_m": 100,
+          "high_risk_coverage": 0.2878338278931751,
+          "direct_los_rate": 1.0,
+          "los_pass_rate": 1.0,
+          "min_remaining_wh": 368.0576422564923,
+          "total_energy_wh": 231.9423577435105,
+          "relay_hover_wh": 0.0,
+          "fleet_energy_wh": 231.9423577435105,
+          "usable": true,
+          "excluded_candidates": 0,
+          "elapsed_ms": 85.7
+        },
+        {
+          "strategy": "uniform_single",
+          "count": 2,
+          "relay": false,
+          "agl_m": 100,
+          "high_risk_coverage": 0.47181008902077154,
+          "direct_los_rate": 1.0,
+          "los_pass_rate": 1.0,
+          "min_remaining_wh": 368.55421107550876,
+          "total_energy_wh": 459.9730294010583,
+          "relay_hover_wh": 0.0,
+          "fleet_energy_wh": 459.9730294010583,
+          "usable": true,
+          "excluded_candidates": 0,
+          "elapsed_ms": 149.2
+        },
+        {
+          "strategy": "risk_weighted_multi",
+          "count": 1,
+          "relay": false,
+          "agl_m": 100,
+          "high_risk_coverage": 0.7091988130563798,
+          "direct_los_rate": 1.0,
+          "los_pass_rate": 1.0,
+          "min_remaining_wh": 370.64128527038383,
+          "total_energy_wh": 229.35871472961648,
+          "relay_hover_wh": 0.0,
+          "fleet_energy_wh": 229.35871472961648,
+          "usable": true,
+          "excluded_candidates": 0,
+          "elapsed_ms": 67.9
+        },
+        {
+          "strategy": "risk_weighted_multi",
+          "count": 2,
+          "relay": false,
+          "agl_m": 100,
+          "high_risk_coverage": 0.9020771513353115,
+          "direct_los_rate": 1.0,
+          "los_pass_rate": 1.0,
+          "min_remaining_wh": 364.56706299141956,
+          "total_energy_wh": 470.3421231119178,
+          "relay_hover_wh": 0.0,
+          "fleet_energy_wh": 470.3421231119178,
+          "usable": true,
+          "excluded_candidates": 0,
+          "elapsed_ms": 116.8
+        },
+        {
+          "strategy": "risk_weighted_multi",
+          "count": 2,
+          "relay": true,
+          "agl_m": 100,
+          "high_risk_coverage": 0.9020771513353115,
+          "direct_los_rate": 1.0,
+          "los_pass_rate": 1.0,
+          "min_remaining_wh": 364.56706299141956,
+          "total_energy_wh": 470.3421231119178,
+          "relay_hover_wh": 0.0,
+          "fleet_energy_wh": 470.3421231119178,
+          "usable": true,
+          "excluded_candidates": 0,
+          "elapsed_ms": 119.2
+        }
+      ],
+      "planning": {
+        "n": 10,
+        "median_ms": 116.0,
+        "p95_nearest_rank_ms": 132.9,
+        "samples_ms": [
+          132.9,
+          115.0,
+          115.9,
+          115.7,
+          118.1,
+          122.1,
+          115.1,
+          116.0,
+          117.3,
+          116.0
+        ]
+      },
+      "spread_and_roads": {
+        "n": 10,
+        "median_ms": 3.6500000000000004,
+        "p95_nearest_rank_ms": 4.3,
+        "samples_ms": [
+          4.3,
+          3.9,
+          3.6,
+          3.8,
+          3.6,
+          3.6,
+          3.6,
+          3.7,
+          3.6,
+          3.8
+        ]
+      }
+    }
+  ],
+  "fire": {
+    "samples": [
+      {
+        "name": "初起明火",
+        "temp": 185,
+        "smoke": 0.91,
+        "label": true,
+        "thermal": true,
+        "dual": "CONFIRMED_WILDFIRE"
+      },
+      {
+        "name": "夏季裸岩",
+        "temp": 19,
+        "smoke": 0.04,
+        "label": false,
+        "thermal": false,
+        "dual": "FALSE_ALARM_SOLAR_ROCK"
+      },
+      {
+        "name": "高温反光面",
+        "temp": 92,
+        "smoke": 0.06,
+        "label": false,
+        "thermal": true,
+        "dual": "RECHECK_NEEDED"
+      },
+      {
+        "name": "报备烧除",
+        "temp": 108,
+        "smoke": 0.84,
+        "label": false,
+        "thermal": true,
+        "dual": "REGISTERED_BURN_MATCH"
+      },
+      {
+        "name": "待复拍",
+        "temp": 52,
+        "smoke": 0.42,
+        "label": null,
+        "thermal": false,
+        "dual": "RECHECK_NEEDED"
+      }
+    ],
+    "thermal": {
+      "false_alarms": 2,
+      "misses": 0,
+      "negatives": 3,
+      "positives": 1,
+      "review": 0
+    },
+    "dual": {
+      "false_alarms": 0,
+      "misses": 0,
+      "negatives": 3,
+      "positives": 1,
+      "review": 3
+    },
+    "teaching_only": true
+  }
+}

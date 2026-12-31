@@ -1,0 +1,62 @@
+{
+  "snapshot_id": "daxinganling_4km_20261216T132455",
+  "sector_id": "daxinganling_4km",
+  "name": "大兴安岭 · 加格达奇",
+  "bbox": {
+    "west": 124.09341766925152,
+    "south": 50.43574190651948,
+    "east": 124.15060367884465,
+    "north": 50.47225156371038
+  },
+  "crs": "EPSG:4326",
+  "grid_spacing_m": 100,
+  "captured_at": "2026-12-16T13:24:55.507948Z",
+  "files": {
+    "dem": {
+      "path": "dem.json",
+      "sha256": "74225f7bce211d8b1ec7c0a09dcb26e95bc6879596883a5c57449d0f04760b08",
+      "source_url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N50_00_E124_00_DEM/Copernicus_DSM_COG_10_N50_00_E124_00_DEM.tif",
+      "license": "Copernicus DEM GLO-30",
+      "attribution": "Copernicus DEM / ESA",
+      "collected_at": "2026-12-16T13:24:55.507948Z",
+      "status": "collected"
+    },
+    "weather": {
+      "path": "weather.json",
+      "sha256": "b3a88f360e81b74fcee6be77d214e1863380c0b10d7f5c69ee965b80b7b3ed4c",
+      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=50.454&longitude=124.122&current=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cwind_direction_10m%2Cprecipitation%2Cweather_code&daily=precipitation_sum&past_days=10&forecast_days=1&timezone=UTC",
+      "license": "CC BY 4.0",
+      "attribution": "Open-Meteo",
+      "collected_at": "2026-12-16T13:24:55.507948Z",
+      "status": "collected"
+    },
+    "osm": {
+      "path": "osm.geojson",
+      "sha256": "bac0310052b7137b46267113dbde07e442c9af145932e378445c7ba84529629d",
+      "source_url": "https://api.openstreetmap.org/api/0.6/map?bbox=124.09341766925152%2C50.43574190651948%2C124.15060367884465%2C50.47225156371038",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "collected_at": "2026-12-16T13:24:55.507948Z",
+      "status": "collected"
+    },
+    "firms": {
+      "path": "firms.csv",
+      "sha256": "b291c04f27a9e71700727728ea10312c405adf25db412607ba41efb97ea6b099",
+      "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_Global_7d.csv",
+      "license": "NASA Earthdata",
+      "attribution": "NASA FIRMS",
+      "collected_at": "2026-12-16T13:24:55.507304Z",
+      "status": "collected",
+      "window": [
+        "2026-12-09",
+        "2026-12-16"
+      ],
+      "dataset_sha256": "27b7f399ab258242deca5e4796efe9eb47ff75157343c411d643ed9565011b74"
+    }
+  },
+  "teaching_example": false,
+  "verified_source": true,
+  "license": "see files",
+  "attribution": "see files",
+  "historical_replay": true
+}

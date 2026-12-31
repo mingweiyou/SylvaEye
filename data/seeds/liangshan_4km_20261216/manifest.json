@@ -1,0 +1,62 @@
+{
+  "snapshot_id": "liangshan_4km_20261216",
+  "sector_id": "liangshan_4km",
+  "name": "凉山 · 泸山",
+  "bbox": {
+    "west": 102.2322556271857,
+    "south": 27.814560584081104,
+    "east": 102.2737376809436,
+    "north": 27.851436999147943
+  },
+  "crs": "EPSG:4326",
+  "grid_spacing_m": 100,
+  "captured_at": "2026-12-16T13:10:25.442856Z",
+  "files": {
+    "dem": {
+      "path": "dem.json",
+      "sha256": "78434c873594ca69738f7fdb26f7616d1f235bd83c51e83acb8dbd5665b3bb73",
+      "source_url": "https://api.open-meteo.com/v1/elevation",
+      "license": "Copernicus DEM / Open-Meteo",
+      "attribution": "Open-Meteo / Copernicus DEM",
+      "collected_at": "2026-12-16T13:10:25.442856Z",
+      "status": "collected"
+    },
+    "weather": {
+      "path": "weather.json",
+      "sha256": "50b33c2710c33d2e51deb5fb1ae48314e4b342fbc2ba30babd56f88fec81ee8d",
+      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=27.833&longitude=102.253&current=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cwind_direction_10m%2Cprecipitation%2Cweather_code&daily=precipitation_sum&past_days=10&forecast_days=1&timezone=UTC",
+      "license": "CC BY 4.0",
+      "attribution": "Open-Meteo",
+      "collected_at": "2026-12-16T13:10:25.442856Z",
+      "status": "collected"
+    },
+    "osm": {
+      "path": "osm.geojson",
+      "sha256": "d7335b73f3f30ef56fc4f1a8ff7d3336544638eba859e5bccfc4712429d50220",
+      "source_url": "https://api.openstreetmap.org/api/0.6/map?bbox=102.2322556271857%2C27.814560584081104%2C102.2737376809436%2C27.851436999147943",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "collected_at": "2026-12-16T13:10:25.442856Z",
+      "status": "collected"
+    },
+    "firms": {
+      "path": "firms.csv",
+      "sha256": "b291c04f27a9e71700727728ea10312c405adf25db412607ba41efb97ea6b099",
+      "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_Global_7d.csv",
+      "license": "NASA Earthdata",
+      "attribution": "NASA FIRMS",
+      "collected_at": "2026-12-16T13:11:46.435909Z",
+      "status": "collected",
+      "window": [
+        "2026-12-09",
+        "2026-12-16"
+      ],
+      "dataset_sha256": "27b7f399ab258242deca5e4796efe9eb47ff75157343c411d643ed9565011b74"
+    }
+  },
+  "teaching_example": false,
+  "verified_source": true,
+  "license": "see files",
+  "attribution": "see files",
+  "historical_replay": true
+}

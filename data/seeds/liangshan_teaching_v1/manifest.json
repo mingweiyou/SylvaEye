@@ -1,0 +1,54 @@
+{
+    "snapshot_id":  "liangshan_teaching_v1",
+    "sector_id":  "liangshan-teaching",
+    "name":  "凉山教学样区（合成示例）",
+    "bbox":  {
+                 "west":  102.0,
+                 "south":  27.0,
+                 "east":  102.2,
+                 "north":  27.2
+             },
+    "crs":  "EPSG:4326",
+    "grid_spacing_m":  30,
+    "captured_at":  "2026-01-01T00:00:00Z",
+    "teaching_example":  true,
+    "verified_source":  false,
+    "license":  "教学演示用途；不代表真实采集数据",
+    "attribution":  [
+                        "合成教学数据；真实来源待替换"
+                    ],
+    "files":  {
+                  "dem":  {
+                              "path":  "dem.json",
+                              "sha256":  "18e95b324796711a4eeece9eda8baf534da45a7c25c3ce94640d83258e5d2e94",
+                              "source_url":  "https://example.invalid/teaching-dem",
+                              "collected_at":  "2026-01-01T00:00:00Z",
+                              "license":  "教学演示",
+                              "attribution":  "synthetic"
+                          },
+                  "weather":  {
+                                  "path":  "weather.json",
+                                  "sha256":  "225A58B57BFEB31F0F052EC1DAECA0E957D0552AA988A3318D0E47E3852C2C45",
+                                  "source_url":  "https://example.invalid/teaching-weather",
+                                  "collected_at":  "2026-01-01T00:00:00Z",
+                                  "license":  "教学演示",
+                                  "attribution":  "synthetic"
+                              },
+                  "firms":  {
+                                "path":  "firms.csv",
+                                "sha256":  "8B35B04F532B74F6A9A60B7DB6B8E8D76BF8A09F9177ECBB6F8A2B443812AE6B",
+                                "source_url":  "https://example.invalid/teaching-firms",
+                                "collected_at":  "2026-01-01T00:00:00Z",
+                                "license":  "教学演示",
+                                "attribution":  "synthetic"
+                            },
+                  "osm":  {
+                              "path":  "osm.geojson",
+                              "sha256":  "06206768C289AF013FCA0A8724063F67E2CA7317EBD369F1ED7A575DE177D2F6",
+                              "source_url":  "https://example.invalid/teaching-osm",
+                              "collected_at":  "2026-01-01T00:00:00Z",
+                              "license":  "教学演示",
+                              "attribution":  "synthetic"
+                          }
+              }
+}

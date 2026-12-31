@@ -1,0 +1,11 @@
+#sources #showRegionalWeather,#regionalWeather button {
+  margin-left:auto;padding:5px 10px;border:1px solid #90bfae;color:#0b604e;background:white;font-size:12px;
+}
+#sources #showRegionalWeather[aria-expanded=true] {background:#106957;color:white}
+#regionalWeather {margin-top:9px;padding:10px 12px;border:1px solid #c7e0d7;border-radius:9px;background:#eff7f4}
+#sources #regionalWeather .weatherHead {display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0;color:#125845;font-size:13px}
+#regionalWeather dl {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:6px 0;gap:5px}
+#sources #regionalWeather dl div {background:white;border-radius:6px;margin:0;padding:7px}
+#regionalWeather dd {margin:2px 0 0;color:#173e36;font-size:15px;font-weight:650;font-variant-numeric:tabular-nums}
+#sources #regionalWeather p {font-size:12px;line-height:1.55;margin:5px 0 0;color:#44635d}
+@media (max-width:450px){#regionalWeather dl {grid-template-columns:repeat(2,minmax(0,1fr))}}

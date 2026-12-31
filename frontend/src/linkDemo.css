@@ -1,0 +1,72 @@
+.mapStatus {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 8px;
+  align-items: center;
+}
+.mapStatus #riskState { flex: 1 1 220px; }
+.mapStatus #riskState:empty { display: none; }
+.mapStatus #riskState:not(:empty) + #linkKey:not([hidden]) { order: 1; flex-basis: 100%; }
+#mapLinks {
+  margin: 0 0 8px auto;
+  padding: 5px 10px;
+  border: 1px solid #dc9288;
+  color: #9e271c;
+  background: #fff5f2;
+  font-size: 13px;
+  font-weight: 700;
+}
+#mapLinks[aria-pressed=true] { background: #a93224; border-color: #a93224; color: white; }
+#mapLinks:hover { border-color: #872316; }
+#linkKey { margin: 0 0 8px; font-size: 13px; font-weight: 600; color: #4f384c; }
+#linkDemo {
+  display: flex; width: 100%; align-items: center; justify-content: space-between;
+  gap: 6px; flex-wrap: wrap; margin-top: 8px; padding: 7px 10px; font-weight: 700;
+  border-color: #a1ccbf; background: #e9f6f1; color: #10594a;
+}
+#linkDemo:hover { background: #d2efe4; }
+#linkDemo span { font-size: 12px; font-weight: 500; margin-left: auto; }
+#losDialog {
+  width: min(1150px,96vw); max-width: 96vw; max-height: 95dvh;
+  padding: 0; border: 0; border-radius: 14px; color: #183e37;
+  font: 14px/1.5 "Microsoft YaHei",system-ui,sans-serif; font-variant-numeric: tabular-nums;
+}
+#losDialog::backdrop { background: #061f20b8; }
+.losTop, .losRow, .losSummary, .losModes {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: space-between;
+}
+.losTop { background: #113733; padding: 13px 20px; color: #c1e1d6; font-size: 13px; }
+#losTitle { color: white; font-size: 21px; margin: 0; }
+.losTop button { color: white; background: #ffffff13; border-color: #ffffff57; }
+.losTop button:hover { background: #ffffff29; }
+.losGrid {
+  display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.14fr);
+  align-items: center; padding: 18px; gap: 22px;
+}
+.losMap { font-size: 13px; text-align: center; color: #172957; }
+.losMap canvas { display: block; width: 100%; border-radius: 9px; margin: 0 auto 10px; }
+.losSummary { margin-bottom: 14px; border-bottom: 1px solid #d6e6df; padding-bottom: 10px; }
+.losSummary strong { font-size: 17px; }
+.losRow { margin-top: 10px; }
+#losCraft { flex: 1; min-width: 125px; }
+#losDialog :is(button,select) { padding: 6px 10px; }
+#losSlider { display: block; width: 100%; padding: 0; margin: 5px 0 14px; cursor: pointer; }
+.losModes button { flex: 1; font-weight: 600; }
+.losModes [aria-pressed=true] { background: #126552; color: white; border-color: #126552; }
+#losChart { margin-top: 10px; background: #f3f8f6; border-radius: 8px; }
+#losChart svg { display:block; width:100%; fill:#28453f; font-size:16px; }
+.losHome { padding: 55px 0; text-align: center; }
+.losNote, .losLegend { font-size: 13px; margin-top: 8px; color: #506b64; }
+#losVerdict { border-left: 4px solid var(--link); padding: 9px 13px; margin-top: 10px;
+  background: color-mix(in srgb,var(--link) 7%,white); border-radius: 5px; }
+#losVerdict strong { font-size: 18px; color: var(--link); }
+@media(max-width: 860px) {
+  .losGrid { grid-template-columns: minmax(0,1fr); padding: 12px; gap: 12px; }
+  .losMap canvas { max-width: 340px; }
+  .losTop { position: sticky; top: 0; padding: 10px; z-index: 1; }
+  #losDialog { font-size: 13px; }
+  #losTitle { font-size: 17px; }
+  #losVerdict strong { font-size: 16px; }
+  #losDialog :is(button,select) { padding: 6px; }
+  #losChart svg { font-size: 19px; }
+}

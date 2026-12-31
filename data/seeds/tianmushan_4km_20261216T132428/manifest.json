@@ -1,0 +1,62 @@
+{
+  "snapshot_id": "tianmushan_4km_20261216T132428",
+  "sector_id": "tianmushan_4km",
+  "name": "浙江 · 天目山",
+  "bbox": {
+    "west": 119.421765915898,
+    "south": 30.325578139747396,
+    "east": 119.46424169217167,
+    "north": 30.362419061772215
+  },
+  "crs": "EPSG:4326",
+  "grid_spacing_m": 100,
+  "captured_at": "2026-12-16T13:24:28.899430Z",
+  "files": {
+    "dem": {
+      "path": "dem.json",
+      "sha256": "fff253af1e63a3b3ddf9fcff9677987de55f8f92bbe5a53984ff97ac03674a9f",
+      "source_url": "https://api.open-meteo.com/v1/elevation",
+      "license": "Copernicus DEM / Open-Meteo",
+      "attribution": "Open-Meteo / Copernicus DEM",
+      "collected_at": "2026-12-16T13:24:28.899430Z",
+      "status": "collected"
+    },
+    "weather": {
+      "path": "weather.json",
+      "sha256": "4866a0226dafc2ff73c162fd132c5e44589f788fc4a02ee85e242cb867d88502",
+      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=30.344&longitude=119.443&current=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cwind_direction_10m%2Cprecipitation%2Cweather_code&daily=precipitation_sum&past_days=10&forecast_days=1&timezone=UTC",
+      "license": "CC BY 4.0",
+      "attribution": "Open-Meteo",
+      "collected_at": "2026-12-16T13:24:28.899430Z",
+      "status": "collected"
+    },
+    "osm": {
+      "path": "osm.geojson",
+      "sha256": "344caa733a9fd46122b3a80380cd62048830668e20f28f01e416e176d2d3437e",
+      "source_url": "https://api.openstreetmap.org/api/0.6/map?bbox=119.421765915898%2C30.325578139747396%2C119.46424169217167%2C30.362419061772215",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "collected_at": "2026-12-16T13:24:28.899430Z",
+      "status": "collected"
+    },
+    "firms": {
+      "path": "firms.csv",
+      "sha256": "b291c04f27a9e71700727728ea10312c405adf25db412607ba41efb97ea6b099",
+      "source_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_Global_7d.csv",
+      "license": "NASA Earthdata",
+      "attribution": "NASA FIRMS",
+      "collected_at": "2026-12-16T13:24:28.898924Z",
+      "status": "collected",
+      "window": [
+        "2026-12-09",
+        "2026-12-16"
+      ],
+      "dataset_sha256": "27b7f399ab258242deca5e4796efe9eb47ff75157343c411d643ed9565011b74"
+    }
+  },
+  "teaching_example": false,
+  "verified_source": true,
+  "license": "see files",
+  "attribution": "see files",
+  "historical_replay": true
+}

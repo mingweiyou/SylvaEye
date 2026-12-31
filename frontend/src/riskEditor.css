@@ -1,0 +1,46 @@
+#riskEditor {
+  width:min(1080px,95vw);max-width:95vw;max-height:94dvh;overflow:auto;border:0;
+  padding:22px;border-radius:16px;color:#173832;background:white;
+  box-shadow:0 16px 70px #08282138;
+}
+#riskEditor::backdrop {background:#102a26a3}
+.zoneHead,.zoneActions,.zoneModes,.zoneStats {display:flex;justify-content:space-between;gap:8px;align-items:center}
+.zoneHead {margin-bottom:14px}
+.zoneHead h2 {margin:0}
+.zoneLayout {display:grid;grid-template-columns:minmax(0,1fr) minmax(294px,34%);gap:22px}
+#riskEditor section {min-width:0;margin:0;padding:0;border:0;box-shadow:none}
+.zoneBoard {position:relative;overflow:hidden;aspect-ratio:1;border-radius:10px;max-height:68dvh;margin:auto}
+.zoneBoard canvas {display:block;height:100%;width:100%}
+#zoneMap {touch-action:none;cursor:crosshair}
+#zoneInk,#zoneBrush {position:absolute;inset:0;pointer-events:none}
+#zoneBrush {border:2px solid white;box-shadow:0 0 0 1.5px #123c36;border-radius:50%;transform:translate(-50%,-50%)}
+.zoneCaption {margin:10px 0 0;font-size:13px}
+.zoneCaption b {color:#a73220}
+.zoneCaption em {color:#12586c;font-style:normal;font-weight:bold}
+#zoneForm {display:grid;align-content:start;gap:9px;min-width:0}
+#zoneSnap,#zoneLast,#zoneForm p {font-size:12px;color:#536d65;margin:0;overflow-wrap:anywhere}
+#zoneLast:empty,#zoneError:empty {display:none}
+#zonePlace {font-size:16px}
+.zoneStats>div,.zoneModes button,.zoneActions button {flex:1}
+.zoneStats>div {background:#eff6f2;font-size:12px;padding:8px 12px;border-radius:8px}
+.zoneStats strong {display:block;font-size:19px}
+.zoneModes button {padding:8px 3px}
+.zoneModes [aria-pressed=true] {background:#116c57;border-color:transparent;color:white}
+.zoneModes [data-level=high][aria-pressed=true] {background:#b63f29}
+.zoneModes [data-level=low][aria-pressed=true] {background:#175971}
+#zoneForm label {display:block;margin:0}
+#zoneForm input:not([type=checkbox]) {width:100%;display:block;margin:3px 0 0}
+#zoneForm .zoneCheck {color:#115949}
+#zoneError {color:#a02d1a;overflow-wrap:anywhere}
+#zoneSave {width:100%;font-weight:600}
+#riskState:not(:empty) {padding:8px 12px;color:#22594d;background:#eaf5ef;font-size:13px;border-radius:7px;margin-bottom:8px}
+#riskState.danger {color:#873b16;background:#fff3db}
+.mapTitle>div:last-child {display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}
+.mapTitle button {white-space:nowrap;margin:0}
+#riskAdmin {color:#0a604e;border-color:#86b9a7}
+@media(max-width:780px) {
+  #riskEditor {padding:13px}
+  .zoneLayout {grid-template-columns:1fr;gap:12px}
+  .zoneBoard {max-height:44dvh}
+  .mapTitle {flex-wrap:wrap}
+}

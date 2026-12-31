@@ -1,0 +1,420 @@
+{
+  "run": "2026-12-18T18:14:21.783493+08:00",
+  "description": "故障注入使用隔离测试数据和模拟传输。online 表示测试适配器返回成功。",
+  "fallback": [
+    {
+      "source": "dem",
+      "fault": "timeout",
+      "replayed": {
+        "origin_snapshot_id": "liangshan_teaching_v1",
+        "source_name": "https://example.invalid/teaching-dem",
+        "license_attribution": "教学演示 · synthetic",
+        "source_mode": "snapshot",
+        "status": "degraded",
+        "source_time": "2026-01-01T00:00:00Z",
+        "snapshot_time": "2026-01-01T00:00:00Z",
+        "fallback_reason": "timeout"
+      },
+      "modes": {
+        "dem": "snapshot",
+        "weather": "online",
+        "firms": "online",
+        "osm": "online"
+      }
+    },
+    {
+      "source": "weather",
+      "fault": "timeout",
+      "replayed": {
+        "origin_snapshot_id": "liangshan_teaching_v1",
+        "source_name": "https://example.invalid/teaching-weather",
+        "license_attribution": "教学演示 · synthetic",
+        "source_mode": "snapshot",
+        "status": "degraded",
+        "source_time": "2026-01-01T00:00:00Z",
+        "snapshot_time": "2026-01-01T00:00:00Z",
+        "fallback_reason": "timeout"
+      },
+      "modes": {
+        "dem": "online",
+        "weather": "snapshot",
+        "firms": "online",
+        "osm": "online"
+      }
+    },
+    {
+      "source": "firms",
+      "fault": "timeout",
+      "replayed": {
+        "origin_snapshot_id": "liangshan_teaching_v1",
+        "source_name": "https://example.invalid/teaching-firms",
+        "license_attribution": "教学演示 · synthetic",
+        "source_mode": "snapshot",
+        "status": "degraded",
+        "source_time": "2026-01-01T00:00:00Z",
+        "snapshot_time": "2026-01-01T00:00:00Z",
+        "fallback_reason": "timeout"
+      },
+      "modes": {
+        "dem": "online",
+        "weather": "online",
+        "firms": "snapshot",
+        "osm": "online"
+      }
+    },
+    {
+      "source": "osm",
+      "fault": "timeout",
+      "replayed": {
+        "origin_snapshot_id": "liangshan_teaching_v1",
+        "source_name": "https://example.invalid/teaching-osm",
+        "license_attribution": "教学演示 · synthetic",
+        "source_mode": "snapshot",
+        "status": "degraded",
+        "source_time": "2026-01-01T00:00:00Z",
+        "snapshot_time": "2026-01-01T00:00:00Z",
+        "fallback_reason": "timeout"
+      },
+      "modes": {
+        "dem": "online",
+        "weather": "online",
+        "firms": "online",
+        "osm": "snapshot"
+      }
+    },
+    {
+      "source": "dem",
+      "fault": "http503",
+      "replayed": {
+        "origin_snapshot_id": "liangshan_teaching_v1",
+        "source_name": "https://example.invalid/teaching-dem",
+        "license_attribution": "教学演示 · synthetic",
+        "source_mode": "snapshot",
+        "status": "degraded",
+        "source_time": "2026-01-01T00:00:00Z",
+        "snapshot_time": "2026-01-01T00:00:00Z",
+        "fallback_reason": "HTTP_503"
+      },
+      "modes": {
+        "dem": "snapshot",
+        "weather": "online",
+        "firms": "online",
+        "osm": "online"
+      }
+    },
+    {
+      "source": "weather",
+      "fault": "http503",
+      "replayed": {
+        "origin_snapshot_id": "liangshan_teaching_v1",
+        "source_name": "https://example.invalid/teaching-weather",
+        "license_attribution": "教学演示 · synthetic",
+        "source_mode": "snapshot",
+        "status": "degraded",
+        "source_time": "2026-01-01T00:00:00Z",
+        "snapshot_time": "2026-01-01T00:00:00Z",
+        "fallback_reason": "HTTP_503"
+      },
+      "modes": {
+        "dem": "online",
+        "weather": "snapshot",
+        "firms": "online",
+        "osm": "online"
+      }
+    },
+    {
+      "source": "firms",
+      "fault": "http503",
+      "replayed": {
+        "origin_snapshot_id": "liangshan_teaching_v1",
+        "source_name": "https://example.invalid/teaching-firms",
+        "license_attribution": "教学演示 · synthetic",
+        "source_mode": "snapshot",
+        "status": "degraded",
+        "source_time": "2026-01-01T00:00:00Z",
+        "snapshot_time": "2026-01-01T00:00:00Z",
+        "fallback_reason": "HTTP_503"
+      },
+      "modes": {
+        "dem": "online",
+        "weather": "online",
+        "firms": "snapshot",
+        "osm": "online"
+      }
+    },
+    {
+      "source": "osm",
+      "fault": "http503",
+      "replayed": {
+        "origin_snapshot_id": "liangshan_teaching_v1",
+        "source_name": "https://example.invalid/teaching-osm",
+        "license_attribution": "教学演示 · synthetic",
+        "source_mode": "snapshot",
+        "status": "degraded",
+        "source_time": "2026-01-01T00:00:00Z",
+        "snapshot_time": "2026-01-01T00:00:00Z",
+        "fallback_reason": "HTTP_503"
+      },
+      "modes": {
+        "dem": "online",
+        "weather": "online",
+        "firms": "online",
+        "osm": "snapshot"
+      }
+    },
+    {
+      "source": "dem",
+      "fault": "malformed",
+      "replayed": {
+        "origin_snapshot_id": "liangshan_teaching_v1",
+        "source_name": "https://example.invalid/teaching-dem",
+        "license_attribution": "教学演示 · synthetic",
+        "source_mode": "snapshot",
+        "status": "degraded",
+        "source_time": "2026-01-01T00:00:00Z",
+        "snapshot_time": "2026-01-01T00:00:00Z",
+        "fallback_reason": "invalid_online_payload"
+      },
+      "modes": {
+        "dem": "snapshot",
+        "weather": "online",
+        "firms": "online",
+        "osm": "online"
+      }
+    },
+    {
+      "source": "weather",
+      "fault": "malformed",
+      "replayed": {
+        "origin_snapshot_id": "liangshan_teaching_v1",
+        "source_name": "https://example.invalid/teaching-weather",
+        "license_attribution": "教学演示 · synthetic",
+        "source_mode": "snapshot",
+        "status": "degraded",
+        "source_time": "2026-01-01T00:00:00Z",
+        "snapshot_time": "2026-01-01T00:00:00Z",
+        "fallback_reason": "missing_current_weather"
+      },
+      "modes": {
+        "dem": "online",
+        "weather": "snapshot",
+        "firms": "online",
+        "osm": "online"
+      }
+    },
+    {
+      "source": "firms",
+      "fault": "malformed",
+      "replayed": {
+        "origin_snapshot_id": "liangshan_teaching_v1",
+        "source_name": "https://example.invalid/teaching-firms",
+        "license_attribution": "教学演示 · synthetic",
+        "source_mode": "snapshot",
+        "status": "degraded",
+        "source_time": "2026-01-01T00:00:00Z",
+        "snapshot_time": "2026-01-01T00:00:00Z",
+        "fallback_reason": "invalid_firms_csv"
+      },
+      "modes": {
+        "dem": "online",
+        "weather": "online",
+        "firms": "snapshot",
+        "osm": "online"
+      }
+    },
+    {
+      "source": "osm",
+      "fault": "malformed",
+      "replayed": {
+        "origin_snapshot_id": "liangshan_teaching_v1",
+        "source_name": "https://example.invalid/teaching-osm",
+        "license_attribution": "教学演示 · synthetic",
+        "source_mode": "snapshot",
+        "status": "degraded",
+        "source_time": "2026-01-01T00:00:00Z",
+        "snapshot_time": "2026-01-01T00:00:00Z",
+        "fallback_reason": "invalid_overpass_response"
+      },
+      "modes": {
+        "dem": "online",
+        "weather": "online",
+        "firms": "online",
+        "osm": "snapshot"
+      }
+    }
+  ],
+  "guard": [
+    {
+      "agl": 39,
+      "gust": 8,
+      "status": 422,
+      "missions": 0,
+      "code": "TERRAIN_COLLISION_RISK"
+    },
+    {
+      "agl": 40,
+      "gust": 12,
+      "status": 200,
+      "missions": 1,
+      "min_battery_wh": 556.2832499999995,
+      "min_los_margin_m": 3.7692307692307168,
+      "usable": true
+    },
+    {
+      "agl": 180,
+      "gust": 12,
+      "status": 200,
+      "missions": 1,
+      "min_battery_wh": 556.2832499999995,
+      "min_los_margin_m": 4.089887640449433,
+      "usable": true
+    },
+    {
+      "agl": 181,
+      "gust": 8,
+      "status": 422,
+      "missions": 0,
+      "code": "THERMAL_GSD_BLUR"
+    },
+    {
+      "agl": 100,
+      "gust": 12.01,
+      "status": 403,
+      "missions": 0,
+      "code": "STOP_WEATHER"
+    },
+    {
+      "agl": 100,
+      "gust": null,
+      "status": 503,
+      "missions": 0,
+      "code": "WEATHER_UNAVAILABLE"
+    }
+  ],
+  "missing": [
+    {
+      "source": "weather",
+      "ingest": 422,
+      "plan": 422,
+      "reason": "WEATHER_UNAVAILABLE",
+      "routing": null
+    },
+    {
+      "source": "dem",
+      "ingest": 422,
+      "plan": 422,
+      "reason": "DEM_UNAVAILABLE",
+      "routing": null
+    },
+    {
+      "source": "firms",
+      "ingest": 200,
+      "plan": 422,
+      "reason": "RISK_UNAVAILABLE",
+      "routing": null
+    },
+    {
+      "source": "osm",
+      "ingest": 200,
+      "plan": 200,
+      "reason": null,
+      "routing": "NO_SAFE_ROUTE"
+    }
+  ],
+  "repository": {
+    "schema_objects": 34,
+    "verified_events": 3,
+    "literal_roundtrip": true,
+    "read_changes": 0,
+    "matched_missions": 1,
+    "matched_incidents": 1
+  },
+  "risk_adjustment": {
+    "counts": [
+      337,
+      373,
+      324,
+      337
+    ],
+    "first_xyz": [
+      [
+        2100.0,
+        4000.0,
+        2225.0
+      ],
+      [
+        1700.0,
+        1700.0,
+        1835.0
+      ],
+      [
+        2100.0,
+        4000.0,
+        2225.0
+      ]
+    ],
+    "usable": [
+      true,
+      false,
+      true
+    ],
+    "restored": true,
+    "uniform_unchanged": true
+  },
+  "outage": {
+    "snapshot": "liangshan_4km_20261216",
+    "sources": {
+      "dem": {
+        "origin_snapshot_id": "liangshan_4km_20261216",
+        "source_name": "https://api.open-meteo.com/v1/elevation",
+        "license_attribution": "Copernicus DEM / Open-Meteo · Open-Meteo / Copernicus DEM",
+        "source_mode": "snapshot",
+        "status": "degraded",
+        "source_time": "2026-12-16T13:10:25.442856Z",
+        "snapshot_time": "2026-12-16T13:10:25.442856Z",
+        "fallback_reason": "HTTP_503"
+      },
+      "weather": {
+        "origin_snapshot_id": "liangshan_4km_20261216",
+        "source_name": "https://api.open-meteo.com/v1/forecast?latitude=27.833&longitude=102.253&current=temperature_2m%2Crelative_humidity_2m%2Cwind_speed_10m%2Cwind_gusts_10m%2Cwind_direction_10m%2Cprecipitation%2Cweather_code&daily=precipitation_sum&past_days=10&forecast_days=1&timezone=UTC",
+        "license_attribution": "CC BY 4.0 · Open-Meteo",
+        "source_mode": "snapshot",
+        "status": "degraded",
+        "source_time": "2026-12-16T13:10:25.442856Z",
+        "snapshot_time": "2026-12-16T13:10:25.442856Z",
+        "fallback_reason": "HTTP_503"
+      },
+      "firms": {
+        "origin_snapshot_id": "liangshan_4km_20261216",
+        "source_name": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_Global_7d.csv",
+        "license_attribution": "NASA Earthdata · NASA FIRMS",
+        "source_mode": "snapshot",
+        "status": "degraded",
+        "source_time": "2026-12-16T13:11:46.435909Z",
+        "snapshot_time": "2026-12-16T13:10:25.442856Z",
+        "fallback_reason": "HTTP_503"
+      },
+      "osm": {
+        "origin_snapshot_id": "liangshan_4km_20261216",
+        "source_name": "https://api.openstreetmap.org/api/0.6/map?bbox=102.2322556271857%2C27.814560584081104%2C102.2737376809436%2C27.851436999147943",
+        "license_attribution": "ODbL 1.0 · © OpenStreetMap contributors",
+        "source_mode": "snapshot",
+        "status": "degraded",
+        "source_time": "2026-12-16T13:10:25.442856Z",
+        "snapshot_time": "2026-12-16T13:10:25.442856Z",
+        "fallback_reason": "HTTP_503"
+      }
+    },
+    "plan": 200,
+    "telemetry": 205,
+    "complete": 1
+  },
+  "stream": {
+    "telemetry": 59,
+    "complete_id": 60,
+    "complete_per_stream": 1,
+    "acknowledged": 204,
+    "simulated": true,
+    "invalid_cursor": 422
+  }
+}

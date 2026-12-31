@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-12-18T05:27:18.848252+00:00",
+  "transport": "HTTP over loopback, disposable SQLite",
+  "snapshot": "liangshan_4km_20261216",
+  "mission": "6b566477-0560-4ddd-9fad-1150b38143ae",
+  "simulated": true,
+  "connections": [
+    {
+      "read_through": 5,
+      "interrupted": true
+    },
+    {
+      "last_event_id": 5,
+      "first_resumed_id": 6,
+      "last_id": 207
+    }
+  ],
+  "exact_waypoints": 205,
+  "aircraft": 2,
+  "incident": 1,
+  "complete": 1,
+  "redelivered_id": 207,
+  "after_ack": 204,
+  "states": [
+    "SNAPSHOT_READY",
+    "PLAN_PENDING",
+    "PLANNED",
+    "SIMULATING",
+    "COMPLETED"
+  ]
+}

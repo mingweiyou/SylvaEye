@@ -1,0 +1,230 @@
+{
+  "recorded_pair": [
+    {
+      "source": "\u811a\u672c\u81ea\u68c0",
+      "method": "GET",
+      "path": "/api/v1/patrol/plan",
+      "status": 200,
+      "request_body": null,
+      "rows": 3,
+      "seq": 6,
+      "time": "2026-12-23T11:50:27.230521+00:00"
+    },
+    {
+      "source": "\u811a\u672c\u81ea\u68c0",
+      "method": "POST",
+      "path": "/api/v1/patrol/plan",
+      "status": 422,
+      "code": "VALIDATION_ERROR",
+      "empty_object": true,
+      "request_body": {},
+      "seq": 8,
+      "time": "2026-12-23T11:50:27.233623+00:00"
+    }
+  ],
+  "checked_at": "2026-12-23T11:50:27.800038+00:00",
+  "base_url": "http://127.0.0.1:8000",
+  "checks": {
+    "GET /openapi.json": {
+      "http": 200,
+      "pna": 200,
+      "request_id": "45c2e0d7-77f6-49e7-a034-ece5572b4ecc"
+    },
+    "GET /api/v1/health": {
+      "http": 200,
+      "pna": 200,
+      "request_id": "9bcd0944-a13e-4e31-8838-2ee928a712d3"
+    },
+    "GET /api/v1/patrol/plan": {
+      "http": 200,
+      "pna": 200,
+      "request_id": "40418054-f6a0-416d-92a8-c1776ecbf3ed",
+      "response": [
+        {
+          "id": "liangshan_4km",
+          "name": "\u51c9\u5c71 \u00b7 \u6cf8\u5c71",
+          "captured_at": "2026-12-16T13:10:25.442856Z",
+          "snapshot_id": "liangshan_4km_20261216",
+          "available": true,
+          "teaching_example": false,
+          "verified_source": true,
+          "status": "available"
+        },
+        {
+          "id": "tianmushan_4km",
+          "name": "\u6d59\u6c5f \u00b7 \u5929\u76ee\u5c71",
+          "captured_at": "2026-12-16T13:24:28.899430Z",
+          "snapshot_id": "tianmushan_4km_20261216T132428",
+          "available": true,
+          "teaching_example": false,
+          "verified_source": true,
+          "status": "available"
+        },
+        {
+          "id": "daxinganling_4km",
+          "name": "\u5927\u5174\u5b89\u5cad \u00b7 \u52a0\u683c\u8fbe\u5947",
+          "captured_at": "2026-12-16T13:24:55.507948Z",
+          "snapshot_id": "daxinganling_4km_20261216T132455",
+          "available": true,
+          "teaching_example": false,
+          "verified_source": true,
+          "status": "available"
+        }
+      ],
+      "snapshots": [
+        "liangshan_4km_20261216",
+        "tianmushan_4km_20261216T132428",
+        "daxinganling_4km_20261216T132455"
+      ]
+    },
+    "POST /api/v1/patrol/plan": {
+      "http": 422,
+      "pna": 200,
+      "request_id": "3edb347a-3b8b-4a25-a296-89c6d875cc4f",
+      "request": {},
+      "response": {
+        "error": {
+          "code": "VALIDATION_ERROR",
+          "message": "\u8bf7\u6c42\u53c2\u6570\u6821\u9a8c\u5931\u8d25",
+          "details": {
+            "errors": [
+              {
+                "type": "missing",
+                "loc": [
+                  "body",
+                  "PatrolPlanRequest",
+                  "sector_id"
+                ],
+                "msg": "Field required",
+                "input": {}
+              },
+              {
+                "type": "missing",
+                "loc": [
+                  "body",
+                  "PatrolPlanRequest",
+                  "snapshot_id"
+                ],
+                "msg": "Field required",
+                "input": {}
+              },
+              {
+                "type": "missing",
+                "loc": [
+                  "body",
+                  "PatrolPlanRequest",
+                  "agl_m"
+                ],
+                "msg": "Field required",
+                "input": {}
+              },
+              {
+                "type": "missing",
+                "loc": [
+                  "body",
+                  "PatrolPlanRequest",
+                  "uav_count"
+                ],
+                "msg": "Field required",
+                "input": {}
+              },
+              {
+                "type": "missing",
+                "loc": [
+                  "body",
+                  "PatrolPlanRequest",
+                  "mission_mode"
+                ],
+                "msg": "Field required",
+                "input": {}
+              },
+              {
+                "type": "missing",
+                "loc": [
+                  "body",
+                  "R1PatrolPlanRequest",
+                  "sector_id"
+                ],
+                "msg": "Field required",
+                "input": {}
+              },
+              {
+                "type": "missing",
+                "loc": [
+                  "body",
+                  "R1PatrolPlanRequest",
+                  "snapshot_id"
+                ],
+                "msg": "Field required",
+                "input": {}
+              },
+              {
+                "type": "missing",
+                "loc": [
+                  "body",
+                  "R1PatrolPlanRequest",
+                  "agl_m"
+                ],
+                "msg": "Field required",
+                "input": {}
+              },
+              {
+                "type": "missing",
+                "loc": [
+                  "body",
+                  "R1PatrolPlanRequest",
+                  "uav_count"
+                ],
+                "msg": "Field required",
+                "input": {}
+              }
+            ]
+          }
+        },
+        "request_id": "3edb347a-3b8b-4a25-a296-89c6d875cc4f"
+      },
+      "code": "VALIDATION_ERROR",
+      "missing_fields": [
+        "agl_m",
+        "mission_mode",
+        "sector_id",
+        "snapshot_id",
+        "uav_count"
+      ]
+    },
+    "POST /api/v1/sectors/ingest": {
+      "http": 422,
+      "pna": 200,
+      "request_id": "cc45aa12-09a7-4ea7-88c0-76f18b094b72",
+      "request": {},
+      "response": {
+        "error": {
+          "code": "VALIDATION_ERROR",
+          "message": "\u8bf7\u6c42\u53c2\u6570\u6821\u9a8c\u5931\u8d25",
+          "details": {
+            "errors": [
+              {
+                "type": "missing",
+                "loc": [
+                  "body",
+                  "sector_id"
+                ],
+                "msg": "Field required",
+                "input": {}
+              }
+            ]
+          }
+        },
+        "request_id": "cc45aa12-09a7-4ea7-88c0-76f18b094b72"
+      },
+      "code": "VALIDATION_ERROR",
+      "missing_fields": [
+        "sector_id"
+      ]
+    }
+  },
+  "verification": "local process self-check, not platform acceptance",
+  "pid": 42232,
+  "started": "2026-12-23T11:50:26.622947+00:00",
+  "command": "python -m scripts.review --check"
+}

@@ -1,0 +1,1576 @@
+{
+  "pytest": {
+    "timestamp": "2026-12-18T18:14:21.783493+08:00",
+    "passed": 239,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "tests": [
+      {
+        "group": "tests.integration.test_agent_workspace",
+        "test": "test_plan_audit_replay_and_fire_review",
+        "seconds": 0.961
+      },
+      {
+        "group": "tests.integration.test_agent_workspace",
+        "test": "test_clarify_refuse_and_degrade",
+        "seconds": 0.115
+      },
+      {
+        "group": "tests.integration.test_agent_workspace",
+        "test": "test_provider_scope_and_redaction",
+        "seconds": 0.111
+      },
+      {
+        "group": "tests.integration.test_agent_workspace",
+        "test": "test_only_public_destinations[127.0.0.1]",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.integration.test_agent_workspace",
+        "test": "test_only_public_destinations[192.168.1.2]",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.integration.test_agent_workspace",
+        "test": "test_only_public_destinations[::1]",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.integration.test_agent_workspace",
+        "test": "test_only_public_destinations[169.254.169.254]",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.integration.test_agent_workspace",
+        "test": "test_only_public_destinations[::ffff:127.0.0.1]",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.integration.test_api",
+        "test": "test_health_contract",
+        "seconds": 0.01
+      },
+      {
+        "group": "tests.integration.test_api",
+        "test": "test_empty_ingest_returns_validation_error_and_request_id",
+        "seconds": 0.005
+      },
+      {
+        "group": "tests.integration.test_api",
+        "test": "test_loopback_frontend_origins_are_allowed",
+        "seconds": 0.019
+      },
+      {
+        "group": "tests.integration.test_api",
+        "test": "test_private_network_preflight_is_only_allowed_for_configured_origin",
+        "seconds": 0.007
+      },
+      {
+        "group": "tests.integration.test_api",
+        "test": "test_sectors_contract",
+        "seconds": 0.123
+      },
+      {
+        "group": "tests.integration.test_api",
+        "test": "test_ingest_rejects_snapshot_for_other_sector",
+        "seconds": 0.018
+      },
+      {
+        "group": "tests.integration.test_api",
+        "test": "test_agent_openapi_contract",
+        "seconds": 0.096
+      },
+      {
+        "group": "tests.integration.test_api",
+        "test": "test_agent_template_mode_contract_and_scope",
+        "seconds": 0.026
+      },
+      {
+        "group": "tests.integration.test_api",
+        "test": "test_agent_template_mode_asks_clarification_for_unknown_intent",
+        "seconds": 0.008
+      },
+      {
+        "group": "tests.integration.test_api",
+        "test": "test_agent_llm_mode_reports_template_fallback",
+        "seconds": 0.009
+      },
+      {
+        "group": "tests.integration.test_api",
+        "test": "test_agent_llm_mode_maps_validated_allowlisted_command",
+        "seconds": 0.009
+      },
+      {
+        "group": "tests.integration.test_api",
+        "test": "test_agent_command_rejects_scope_mismatch",
+        "seconds": 0.023
+      },
+      {
+        "group": "tests.integration.test_api",
+        "test": "test_agent_command_rejects_unknown_mode",
+        "seconds": 0.011
+      },
+      {
+        "group": "tests.integration.test_api",
+        "test": "test_blocked_agent_command_is_audited_without_persisting_command_text",
+        "seconds": 0.043
+      },
+      {
+        "group": "tests.integration.test_api",
+        "test": "test_request_id_is_propagated",
+        "seconds": 0.009
+      },
+      {
+        "group": "tests.integration.test_forest_health_api",
+        "test": "test_create_list_and_review_anomaly_appends_verified_audit",
+        "seconds": 0.078
+      },
+      {
+        "group": "tests.integration.test_forest_health_api",
+        "test": "test_update_is_audited_and_filter_does_not_leak_other_scopes",
+        "seconds": 0.091
+      },
+      {
+        "group": "tests.integration.test_forest_health_api",
+        "test": "test_create_rejects_snapshot_scope_and_invalid_manual_input",
+        "seconds": 0.07
+      },
+      {
+        "group": "tests.integration.test_forest_health_api",
+        "test": "test_anomaly_records_are_only_visible_in_requested_scope",
+        "seconds": 0.078
+      },
+      {
+        "group": "tests.integration.test_forest_health_api",
+        "test": "test_revisit_priority_rejection_and_grid_scope",
+        "seconds": 0.178
+      },
+      {
+        "group": "tests.integration.test_forest_health_api",
+        "test": "test_thermal_reconnect_resumes_before_and_after_alert",
+        "seconds": 0.175
+      },
+      {
+        "group": "tests.integration.test_forest_health_api",
+        "test": "test_mcp_does_not_create_a_mission_or_approve",
+        "seconds": 1.257
+      },
+      {
+        "group": "tests.integration.test_forest_health_api",
+        "test": "test_seasons_merge_grid_and_never_infer_recovery_from_absence",
+        "seconds": 0.121
+      },
+      {
+        "group": "tests.integration.test_forest_health_api",
+        "test": "test_interactive_ablation_preserves_unsafe_trials_and_guard",
+        "seconds": 1.414
+      },
+      {
+        "group": "tests.integration.test_incident_api",
+        "test": "test_assess_incident_contract",
+        "seconds": 0.031
+      },
+      {
+        "group": "tests.integration.test_incident_api",
+        "test": "test_assess_rejects_invalid_weather",
+        "seconds": 0.006
+      },
+      {
+        "group": "tests.integration.test_incident_api",
+        "test": "test_incident_assessment_rejects_coordinate_outside_exact_bbox",
+        "seconds": 0.016
+      },
+      {
+        "group": "tests.integration.test_incident_api",
+        "test": "test_registered_burn_id_is_marked_unverified_and_not_trusted",
+        "seconds": 0.021
+      },
+      {
+        "group": "tests.integration.test_incident_api",
+        "test": "test_missing_snapshot_weather_does_not_invent_zero_wind_or_direction",
+        "seconds": 0.027
+      },
+      {
+        "group": "tests.integration.test_incident_api",
+        "test": "test_dispatch_reject_flows_through_pending_approval_and_audit_verifies",
+        "seconds": 0.038
+      },
+      {
+        "group": "tests.integration.test_incident_api",
+        "test": "test_dispatch_approve_requires_token_and_safe_context",
+        "seconds": 0.025
+      },
+      {
+        "group": "tests.integration.test_incident_api",
+        "test": "test_dispatch_approve_is_blocked_without_same_snapshot_safe_mission",
+        "seconds": 0.033
+      },
+      {
+        "group": "tests.integration.test_incident_api",
+        "test": "test_dispatch_approve_requires_commander_signature",
+        "seconds": 0.021
+      },
+      {
+        "group": "tests.integration.test_incident_api",
+        "test": "test_registered_burn_does_not_enter_pending_dispatch",
+        "seconds": 0.017
+      },
+      {
+        "group": "tests.integration.test_openapi_contract",
+        "test": "test_openapi_file_matches_runtime_contract",
+        "seconds": 0.008
+      },
+      {
+        "group": "tests.integration.test_original_contract",
+        "test": "test_original_tables_and_routes_are_still_live",
+        "seconds": 0.05
+      },
+      {
+        "group": "tests.integration.test_original_contract",
+        "test": "test_r1_payload_explicit_compatibility_does_not_relax_current_contract",
+        "seconds": 0.357
+      },
+      {
+        "group": "tests.integration.test_original_contract",
+        "test": "test_lifecycle_resume_and_reread_cannot_duplicate_completion",
+        "seconds": 0.497
+      },
+      {
+        "group": "tests.integration.test_original_contract",
+        "test": "test_degraded_plan_requires_new_checked_route",
+        "seconds": 0.522
+      },
+      {
+        "group": "tests.integration.test_original_contract",
+        "test": "test_resources_and_approval_recheck_before_token_consumption",
+        "seconds": 0.549
+      },
+      {
+        "group": "tests.integration.test_original_contract",
+        "test": "test_original_wording_blocks_unauthorized_command",
+        "seconds": 0.052
+      },
+      {
+        "group": "tests.integration.test_original_contract",
+        "test": "test_bound_text_roundtrip_preserves_schema_and_audit",
+        "seconds": 0.435
+      },
+      {
+        "group": "tests.integration.test_original_contract",
+        "test": "test_damaged_replay_does_not_advance_state[missing]",
+        "seconds": 0.38
+      },
+      {
+        "group": "tests.integration.test_original_contract",
+        "test": "test_damaged_replay_does_not_advance_state[wrong_position]",
+        "seconds": 0.282
+      },
+      {
+        "group": "tests.integration.test_original_contract",
+        "test": "test_damaged_replay_does_not_advance_state[reserve]",
+        "seconds": 0.277
+      },
+      {
+        "group": "tests.integration.test_original_contract",
+        "test": "test_damaged_replay_does_not_advance_state[wrong_type]",
+        "seconds": 0.282
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_empty_patrol_post_is_live_schema_validation",
+        "seconds": 0.052
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_patrol_ab_compares_snapshot_without_saving_mission[12.0-200-None]",
+        "seconds": 0.063
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_patrol_ab_compares_snapshot_without_saving_mission[12.01-403-STOP_WEATHER]",
+        "seconds": 0.054
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_patrol_ab_compares_snapshot_without_saving_mission[None-503-WEATHER_UNAVAILABLE]",
+        "seconds": 0.052
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_patrol_ab_rejects_snapshot_owned_by_another_sector",
+        "seconds": 0.052
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_incident_assessment_rejects_coordinate_outside_exact_bbox",
+        "seconds": 0.052
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_patrol_rejects_invalid_mission_mode",
+        "seconds": 0.055
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_forest_health_mission_mode_is_persisted_separately_from_planner",
+        "seconds": 0.062
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_patrol_rejects_snapshot_owned_by_another_sector",
+        "seconds": 0.053
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_patrol_api_enforces_agl_and_gust_boundaries",
+        "seconds": 0.058
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_risk_weighted_multi_patrol_prioritizes_highest_risk_cell",
+        "seconds": 0.072
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_incident_assessment_rejects_snapshot_owned_by_another_sector",
+        "seconds": 0.056
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_incident_approval_uses_same_snapshot_mission_and_verified_token",
+        "seconds": 0.088
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_agent_incident_result_never_contains_approval_token",
+        "seconds": 0.058
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_incident_rejects_mission_from_another_snapshot",
+        "seconds": 0.06
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_no_safe_route_approval_rolls_back_state_and_audit",
+        "seconds": 0.063
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_patrol_rejects_gust_strictly_above_12_and_accepts_boundary",
+        "seconds": 0.067
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_agent_command_executes_patrol_tool_with_parsed_arguments",
+        "seconds": 0.064
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_agent_fire_assessment_requires_observed_inputs",
+        "seconds": 0.058
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_agent_fire_assessment_explains_deterministic_triage",
+        "seconds": 0.065
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_agent_command_requires_altitude_and_uav_count_before_planning",
+        "seconds": 0.055
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_snapshot_replay_guard_matrix[39-8-422]",
+        "seconds": 0.052
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_snapshot_replay_guard_matrix[40-12-200]",
+        "seconds": 0.059
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_snapshot_replay_guard_matrix[180-12-200]",
+        "seconds": 0.064
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_snapshot_replay_guard_matrix[181-8-422]",
+        "seconds": 0.054
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_snapshot_replay_guard_matrix[100-12.01-403]",
+        "seconds": 0.062
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_snapshot_replay_guard_matrix[100-None-503]",
+        "seconds": 0.06
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_invalid_offline_weather_is_not_a_safe_plan[relative_humidity_pct-110]",
+        "seconds": 0.059
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_invalid_offline_weather_is_not_a_safe_plan[temperature_c-None]",
+        "seconds": 0.057
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_invalid_offline_weather_is_not_a_safe_plan[wind_speed_mps--1]",
+        "seconds": 0.057
+      },
+      {
+        "group": "tests.integration.test_patrol_guards",
+        "test": "test_invalid_offline_weather_is_not_a_safe_plan[precipitation_mm-False]",
+        "seconds": 0.054
+      },
+      {
+        "group": "tests.integration.test_review",
+        "test": "test_review_preflight_and_contract_only[null]",
+        "seconds": 0.038
+      },
+      {
+        "group": "tests.integration.test_review",
+        "test": "test_review_preflight_and_contract_only[https://classroom.example]",
+        "seconds": 0.041
+      },
+      {
+        "group": "tests.integration.test_review",
+        "test": "test_three_public_snapshots_and_return_distance",
+        "seconds": 0.83
+      },
+      {
+        "group": "tests.integration.test_review",
+        "test": "test_altitude_study_never_issues_a_mission",
+        "seconds": 0.919
+      },
+      {
+        "group": "tests.integration.test_review",
+        "test": "test_private_diagnostic_history_tracks_actual_external_requests_only",
+        "seconds": 0.018
+      },
+      {
+        "group": "tests.integration.test_review",
+        "test": "test_same_path_public_catalog_and_validation",
+        "seconds": 0.097
+      },
+      {
+        "group": "tests.integration.test_review",
+        "test": "test_diagnostic_pair_requires_same_origin_but_does_not_store_its_name",
+        "seconds": 0.043
+      },
+      {
+        "group": "tests.integration.test_review",
+        "test": "test_diagnostics_withhold_unapproved_body",
+        "seconds": 0.01
+      },
+      {
+        "group": "tests.integration.test_risk_layers",
+        "test": "test_revision_route_reduction_and_restore",
+        "seconds": 1.73
+      },
+      {
+        "group": "tests.integration.test_risk_layers",
+        "test": "test_all_read_only_planners_share_layer_and_other_sectors_do_not",
+        "seconds": 2.826
+      },
+      {
+        "group": "tests.integration.test_risk_layers",
+        "test": "test_reject_invalid_layer_and_cross_sector",
+        "seconds": 0.136
+      },
+      {
+        "group": "tests.integration.test_risk_layers",
+        "test": "test_fixed_altitude_returns_first_unsafe_sample_without_creating_mission",
+        "seconds": 0.108
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_snapshot_ingest_works_without_network",
+        "seconds": 0.019
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_snapshot_firms_coordinates_raise_mapped_risk_cell",
+        "seconds": 0.017
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_online_preferred_uses_successful_online_payloads",
+        "seconds": 0.21
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_online_single_source_failure_keeps_snapshot_source",
+        "seconds": 0.091
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_online_preferred_failure_is_explicitly_degraded",
+        "seconds": 0.049
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_one_source_fault_keeps_other_three_online[timeout-dem]",
+        "seconds": 0.09
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_one_source_fault_keeps_other_three_online[timeout-weather]",
+        "seconds": 0.129
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_one_source_fault_keeps_other_three_online[timeout-firms]",
+        "seconds": 0.14
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_one_source_fault_keeps_other_three_online[timeout-osm]",
+        "seconds": 0.158
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_one_source_fault_keeps_other_three_online[http503-dem]",
+        "seconds": 0.107
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_one_source_fault_keeps_other_three_online[http503-weather]",
+        "seconds": 0.157
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_one_source_fault_keeps_other_three_online[http503-firms]",
+        "seconds": 0.159
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_one_source_fault_keeps_other_three_online[http503-osm]",
+        "seconds": 0.152
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_one_source_fault_keeps_other_three_online[malformed-dem]",
+        "seconds": 0.102
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_one_source_fault_keeps_other_three_online[malformed-weather]",
+        "seconds": 0.152
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_one_source_fault_keeps_other_three_online[malformed-firms]",
+        "seconds": 0.146
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_one_source_fault_keeps_other_three_online[malformed-osm]",
+        "seconds": 0.153
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_total_outage_keeps_public_snapshot_plan_and_replay",
+        "seconds": 0.384
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_no_firms_key_only_firms_returns_snapshot",
+        "seconds": 0.098
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_no_dem_foundation_refuses_ingest",
+        "seconds": 0.026
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_missing_marker_overrides_placeholder_file[weather]",
+        "seconds": 0.075
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_missing_marker_overrides_placeholder_file[dem]",
+        "seconds": 0.074
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_missing_marker_overrides_placeholder_file[firms]",
+        "seconds": 0.184
+      },
+      {
+        "group": "tests.integration.test_sector_ingest",
+        "test": "test_missing_marker_overrides_placeholder_file[osm]",
+        "seconds": 0.402
+      },
+      {
+        "group": "tests.integration.test_settings_api",
+        "test": "test_settings_patch_persists_without_claiming_device_connectivity",
+        "seconds": 0.055
+      },
+      {
+        "group": "tests.integration.test_settings_api",
+        "test": "test_weather_location_can_be_changed_and_persisted",
+        "seconds": 23.077
+      },
+      {
+        "group": "tests.integration.test_settings_api",
+        "test": "test_settings_patch_merges_nested_fields_without_resetting_unset_values",
+        "seconds": 0.051
+      },
+      {
+        "group": "tests.integration.test_settings_api",
+        "test": "test_settings_patch_rejects_nested_null_values",
+        "seconds": 0.04
+      },
+      {
+        "group": "tests.integration.test_settings_api",
+        "test": "test_route_presets_crud_and_waypoint_validation",
+        "seconds": 0.095
+      },
+      {
+        "group": "tests.integration.test_settings_api",
+        "test": "test_weather_locations_and_unavailable_state",
+        "seconds": 0.041
+      },
+      {
+        "group": "tests.integration.test_settings_api",
+        "test": "test_weather_uses_met_norway_when_open_meteo_is_unavailable",
+        "seconds": 0.051
+      },
+      {
+        "group": "tests.integration.test_settings_api",
+        "test": "test_imagery_upload_decodes_geotiff_and_serves_preview",
+        "seconds": 0.141
+      },
+      {
+        "group": "tests.integration.test_settings_api",
+        "test": "test_imagery_preview_returns_not_found_for_unknown_id",
+        "seconds": 0.041
+      },
+      {
+        "group": "tests.integration.test_sim_stream",
+        "test": "test_console_overview_empty_database_and_required_sector",
+        "seconds": 0.055
+      },
+      {
+        "group": "tests.integration.test_sim_stream",
+        "test": "test_console_overview_returns_latest_mission_telemetry_and_scoped_incidents",
+        "seconds": 0.058
+      },
+      {
+        "group": "tests.integration.test_sim_stream",
+        "test": "test_sim_stream_emits_ordered_simulated_events",
+        "seconds": 0.103
+      },
+      {
+        "group": "tests.integration.test_sim_stream",
+        "test": "test_sim_stream_unknown_mission_returns_404",
+        "seconds": 0.006
+      },
+      {
+        "group": "tests.integration.test_sim_stream",
+        "test": "test_stream_invalid_cursor_and_terminal_redelivery",
+        "seconds": 0.098
+      },
+      {
+        "group": "tests.test_innovation",
+        "test": "test_mcp_stdio",
+        "seconds": 0.801
+      },
+      {
+        "group": "tests.test_innovation",
+        "test": "test_missing_firms_weighted_unavailable",
+        "seconds": 0.223
+      },
+      {
+        "group": "tests.test_innovation",
+        "test": "test_guard_and_teaching_cases",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.test_innovation",
+        "test": "test_unresolved_ridge_is_not_approval_ready",
+        "seconds": 0.426
+      },
+      {
+        "group": "tests.test_mountain_physics_and_guards",
+        "test": "test_01_relief",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.test_mountain_physics_and_guards",
+        "test": "test_02_sources",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.test_mountain_physics_and_guards",
+        "test": "test_03_risk",
+        "seconds": 0.002
+      },
+      {
+        "group": "tests.test_mountain_physics_and_guards",
+        "test": "test_04_collision",
+        "seconds": 0.105
+      },
+      {
+        "group": "tests.test_mountain_physics_and_guards",
+        "test": "test_05_height",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.test_mountain_physics_and_guards",
+        "test": "test_06_profile",
+        "seconds": 0.16
+      },
+      {
+        "group": "tests.test_mountain_physics_and_guards",
+        "test": "test_07_climb",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.test_mountain_physics_and_guards",
+        "test": "test_08_stop_weather",
+        "seconds": 0.005
+      },
+      {
+        "group": "tests.test_mountain_physics_and_guards",
+        "test": "test_09_reserve",
+        "seconds": 0.14
+      },
+      {
+        "group": "tests.test_mountain_physics_and_guards",
+        "test": "test_10_ridge",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.test_mountain_physics_and_guards",
+        "test": "test_11_relay_and_coverage",
+        "seconds": 0.297
+      },
+      {
+        "group": "tests.test_mountain_physics_and_guards",
+        "test": "test_12_rock",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.test_mountain_physics_and_guards",
+        "test": "test_13_same_endpoints_detour",
+        "seconds": 0.002
+      },
+      {
+        "group": "tests.test_mountain_physics_and_guards",
+        "test": "test_14_guard",
+        "seconds": 0.028
+      },
+      {
+        "group": "tests.test_mountain_physics_and_guards",
+        "test": "test_15_audit_and_replay",
+        "seconds": 0.471
+      },
+      {
+        "group": "tests.unit.test_database",
+        "test": "test_database_initializes_six_tables_and_indexes",
+        "seconds": 0.035
+      },
+      {
+        "group": "tests.unit.test_database",
+        "test": "test_database_initialization_migrates_patrol_mode_without_inference",
+        "seconds": 0.002
+      },
+      {
+        "group": "tests.unit.test_database",
+        "test": "test_database_initialization_migrates_snapshot_source_mode_without_data_loss",
+        "seconds": 0.002
+      },
+      {
+        "group": "tests.unit.test_database",
+        "test": "test_database_initialization_migrates_nullable_guard_audit_incident_id",
+        "seconds": 0.002
+      },
+      {
+        "group": "tests.unit.test_database",
+        "test": "test_foreign_keys_are_enabled_and_restrict_parent_delete",
+        "seconds": 0.036
+      },
+      {
+        "group": "tests.unit.test_database",
+        "test": "test_check_constraints_reject_invalid_values",
+        "seconds": 0.034
+      },
+      {
+        "group": "tests.unit.test_database",
+        "test": "test_pydantic_contracts_validate_units_coordinates_and_utc",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_database",
+        "test": "test_pydantic_contracts_reject_invalid_values",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_database",
+        "test": "test_audit_contract_and_repository_are_append_only",
+        "seconds": 0.034
+      },
+      {
+        "group": "tests.unit.test_fire_assessment",
+        "test": "test_triage_four_ordered_branches",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_fire_assessment",
+        "test": "test_triage_rejects_invalid_inputs",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_fire_assessment",
+        "test": "test_spread_is_teaching_geojson_with_three_windows",
+        "seconds": 0.002
+      },
+      {
+        "group": "tests.unit.test_fire_assessment",
+        "test": "test_road_status_has_explicit_no_water_or_route",
+        "seconds": 0.003
+      },
+      {
+        "group": "tests.unit.test_fire_assessment",
+        "test": "test_routes_on_osm_track_path_and_finds_nearby_waterway",
+        "seconds": 0.002
+      },
+      {
+        "group": "tests.unit.test_fire_assessment",
+        "test": "test_missing_road_or_water_data_is_reported_without_invention",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_fire_assessment",
+        "test": "test_missing_water_data_keeps_route_and_reports_unavailability",
+        "seconds": 0.002
+      },
+      {
+        "group": "tests.unit.test_forest_health",
+        "test": "test_priority_is_rule_based_and_deterministic_regardless_of_input_order",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_forest_health",
+        "test": "test_manual_input_is_normalized_and_starts_pending_human_review",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_forest_health",
+        "test": "test_invalid_manual_input_is_rejected[changes0-location]",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_forest_health",
+        "test": "test_invalid_manual_input_is_rejected[changes1-location]",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_forest_health",
+        "test": "test_invalid_manual_input_is_rejected[changes2-location]",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_forest_health",
+        "test": "test_invalid_manual_input_is_rejected[changes3-severity]",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_forest_health",
+        "test": "test_invalid_manual_input_is_rejected[changes4-uncertainty]",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_forest_health",
+        "test": "test_invalid_manual_input_is_rejected[changes5-uncertainty]",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_forest_health",
+        "test": "test_invalid_manual_input_is_rejected[changes6-uncertainty]",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_forest_health",
+        "test": "test_invalid_manual_input_is_rejected[changes7-evidence]",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_forest_health",
+        "test": "test_invalid_manual_input_is_rejected[changes8-evidence]",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_forest_health",
+        "test": "test_invalid_manual_input_is_rejected[changes9-evidence]",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_forest_health",
+        "test": "test_invalid_manual_input_is_rejected[changes10-notes]",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_forest_health",
+        "test": "test_no_automated_diagnosis_is_claimed",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_fr01",
+        "test": "test_teaching_snapshot_loads_offline",
+        "seconds": 0.024
+      },
+      {
+        "group": "tests.unit.test_fr01",
+        "test": "test_sector_snapshot_selection_and_cross_sector_guard",
+        "seconds": 0.212
+      },
+      {
+        "group": "tests.unit.test_fr01",
+        "test": "test_terrain_aspect_and_slope_boundaries",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_fr01",
+        "test": "test_fwi_and_risk_boundaries",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_fr01",
+        "test": "test_stale_weather_is_not_fresh",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_fr01",
+        "test": "test_retry_has_finite_attempts",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_fr01",
+        "test": "test_snapshot_settings_do_not_require_firms_token",
+        "seconds": 0.003
+      },
+      {
+        "group": "tests.unit.test_fr01",
+        "test": "test_online_adapters_use_expected_requests_and_finite_timeout",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_fr01",
+        "test": "test_firms_adapter_without_token_does_not_make_request",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_fr01",
+        "test": "test_liangshan_square_encloses_all_projected_corners",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_fr01",
+        "test": "test_online_replacement_clears_inherited_verified_source",
+        "seconds": 0.045
+      },
+      {
+        "group": "tests.unit.test_fr04",
+        "test": "test_canonical_digest_and_tamper_detection",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_fr04",
+        "test": "test_template_command_is_offline_and_whitelisted",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_fr04",
+        "test": "test_template_command_asks_for_clarification_when_intent_is_unknown",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_fr04",
+        "test": "test_patrol_arguments_are_extracted_from_natural_language",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_fr04",
+        "test": "test_blocked_command_pattern_is_recognized_without_echoing_command",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_fr04",
+        "test": "test_approval_confirmation_token_is_consumed_once",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_fr04",
+        "test": "test_approval_rejects_invalid_confirmation_token_without_mutation",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_llm_mcp_adapters",
+        "test": "test_missing_credentials_uses_template_fallback",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_llm_mcp_adapters",
+        "test": "test_unknown_intent_requires_clarification_when_credentials_are_missing",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_llm_mcp_adapters",
+        "test": "test_timeout_and_network_errors_fall_back",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_llm_mcp_adapters",
+        "test": "test_valid_command_is_returned_as_validated_allowlisted_data",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_llm_mcp_adapters",
+        "test": "test_malformed_or_out_of_scope_responses_fall_back",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_llm_mcp_adapters",
+        "test": "test_explicit_approval_or_safety_override_is_rejected_without_transport",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_llm_mcp_adapters",
+        "test": "test_credentials_never_appear_in_result",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_mountain_planner",
+        "test": "test_agl_boundaries_and_gsd",
+        "seconds": 0.012
+      },
+      {
+        "group": "tests.unit.test_mountain_planner",
+        "test": "test_weather_guard_and_fixed_altitude_rejection",
+        "seconds": 0.011
+      },
+      {
+        "group": "tests.unit.test_mountain_planner",
+        "test": "test_missing_gust_cannot_be_replaced_by_average_wind",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_mountain_planner",
+        "test": "test_teaching_snapshot_plans_with_historical_weather_warning",
+        "seconds": 0.005
+      },
+      {
+        "group": "tests.unit.test_mountain_planner",
+        "test": "test_non_teaching_snapshot_without_fresh_weather_is_still_rejected",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_mountain_planner",
+        "test": "test_los_clearance_and_relay_shape",
+        "seconds": 0.006
+      },
+      {
+        "group": "tests.unit.test_mountain_planner",
+        "test": "test_los_profile_enforces_exact_15m_clearance_boundary",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_mountain_planner",
+        "test": "test_los_profile_samples_short_segments_from_dem",
+        "seconds": 0.0
+      },
+      {
+        "group": "tests.unit.test_mountain_planner",
+        "test": "test_energy_guard_accepts_exact_20_percent_reserve_and_rejects_over_limit",
+        "seconds": 0.005
+      },
+      {
+        "group": "tests.unit.test_mountain_planner",
+        "test": "test_energy_guard_rejects_route_that_exceeds_80_percent_capacity",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_mountain_planner",
+        "test": "test_ab_uses_computed_coverage_and_energy",
+        "seconds": 0.01
+      },
+      {
+        "group": "tests.unit.test_release",
+        "test": "test_external_receipt_integrity",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_sector_readiness",
+        "test": "test_uninitialized_sector_does_not_compute_or_persist[sectors/ingest-tianmushan]",
+        "seconds": 0.02
+      },
+      {
+        "group": "tests.unit.test_sector_readiness",
+        "test": "test_uninitialized_sector_does_not_compute_or_persist[sectors/ingest-daxinganling]",
+        "seconds": 0.019
+      },
+      {
+        "group": "tests.unit.test_sector_readiness",
+        "test": "test_uninitialized_sector_does_not_compute_or_persist[sectors/ingest-liangshan_4km]",
+        "seconds": 0.022
+      },
+      {
+        "group": "tests.unit.test_sector_readiness",
+        "test": "test_uninitialized_sector_does_not_compute_or_persist[sectors/ingest-other]",
+        "seconds": 0.022
+      },
+      {
+        "group": "tests.unit.test_sector_readiness",
+        "test": "test_uninitialized_sector_does_not_compute_or_persist[patrol/plan-tianmushan]",
+        "seconds": 0.012
+      },
+      {
+        "group": "tests.unit.test_sector_readiness",
+        "test": "test_uninitialized_sector_does_not_compute_or_persist[patrol/plan-daxinganling]",
+        "seconds": 0.012
+      },
+      {
+        "group": "tests.unit.test_sector_readiness",
+        "test": "test_uninitialized_sector_does_not_compute_or_persist[patrol/plan-liangshan_4km]",
+        "seconds": 0.01
+      },
+      {
+        "group": "tests.unit.test_sector_readiness",
+        "test": "test_uninitialized_sector_does_not_compute_or_persist[patrol/plan-other]",
+        "seconds": 0.01
+      },
+      {
+        "group": "tests.unit.test_sector_readiness",
+        "test": "test_uninitialized_sector_does_not_compute_or_persist[patrol/ab-compare-tianmushan]",
+        "seconds": 0.01
+      },
+      {
+        "group": "tests.unit.test_sector_readiness",
+        "test": "test_uninitialized_sector_does_not_compute_or_persist[patrol/ab-compare-daxinganling]",
+        "seconds": 0.012
+      },
+      {
+        "group": "tests.unit.test_sector_readiness",
+        "test": "test_uninitialized_sector_does_not_compute_or_persist[patrol/ab-compare-liangshan_4km]",
+        "seconds": 0.011
+      },
+      {
+        "group": "tests.unit.test_sector_readiness",
+        "test": "test_uninitialized_sector_does_not_compute_or_persist[patrol/ab-compare-other]",
+        "seconds": 0.011
+      },
+      {
+        "group": "tests.unit.test_sector_readiness",
+        "test": "test_missing_version_does_not_substitute_or_mask_bad_input",
+        "seconds": 0.048
+      },
+      {
+        "group": "tests.unit.test_sql_parameters",
+        "test": "test_database_calls_use_static_sql",
+        "seconds": 0.171
+      },
+      {
+        "group": "tests.unit.test_sql_parameters",
+        "test": "test_console_overview_binds_sector_and_snapshot[None]",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_sql_parameters",
+        "test": "test_console_overview_binds_sector_and_snapshot[\\u5c71\\u810a A]",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_sql_parameters",
+        "test": "test_console_overview_binds_sector_and_snapshot[O'Brien]",
+        "seconds": 0.001
+      },
+      {
+        "group": "tests.unit.test_sql_parameters",
+        "test": "test_console_overview_binds_sector_and_snapshot[v_2%]",
+        "seconds": 0.002
+      }
+    ]
+  },
+  "playwright": {
+    "timestamp": "2026-12-18T10:20:55.088Z",
+    "passed": 29,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "tests": [
+      {
+        "group": "agent-desk.spec.ts",
+        "test": "command draws one patrol, hands off a preview and verifies both logs",
+        "seconds": 3.314
+      },
+      {
+        "group": "agent-desk.spec.ts",
+        "test": "model window keeps temporary key out of template calls, storage and reload",
+        "seconds": 1.338
+      },
+      {
+        "group": "agent-fire.spec.ts",
+        "test": "fire command returns a deterministic teaching explanation from the live API",
+        "seconds": 0.143
+      },
+      {
+        "group": "agent-fire.spec.ts",
+        "test": "fire command asks for observed inputs instead of inventing them",
+        "seconds": 0.087
+      },
+      {
+        "group": "canvas-fallback.spec.ts",
+        "test": "terrain falls back to Canvas 2D when WebGL is unavailable",
+        "seconds": 0.679
+      },
+      {
+        "group": "fixed-height.spec.ts",
+        "test": "Liangshan fixed altitude stays a diagnostic until the user requests terrain following",
+        "seconds": 1.566
+      },
+      {
+        "group": "profile.spec.ts",
+        "test": "route focus, distance cursor, fleet overview and stale result guard",
+        "seconds": 2.489
+      },
+      {
+        "group": "recovery.spec.ts",
+        "test": "real two-aircraft stream survives 2 s offline with exact ordered positions",
+        "seconds": 16.7
+      },
+      {
+        "group": "recovery.spec.ts",
+        "test": "missing sector cannot silently substitute a different snapshot",
+        "seconds": 2.297
+      },
+      {
+        "group": "recovery.spec.ts",
+        "test": "planning catalog returns real public versions and rejects empty plan on the same URL",
+        "seconds": 0.762
+      },
+      {
+        "group": "recovery.spec.ts",
+        "test": "diagnostics separate new external evidence from earlier requests (isolated UI fixture)",
+        "seconds": 3.293
+      },
+      {
+        "group": "risk-editor.spec.ts",
+        "test": "real risk editing persists, replans, decreases and restores flight coordinates",
+        "seconds": 3.569
+      },
+      {
+        "group": "source-status.spec.ts",
+        "test": "visible missing data and operational limits · dem (injected response)",
+        "seconds": 0.598
+      },
+      {
+        "group": "source-status.spec.ts",
+        "test": "visible missing data and operational limits · weather (injected response)",
+        "seconds": 0.635
+      },
+      {
+        "group": "source-status.spec.ts",
+        "test": "visible missing data and operational limits · firms (injected response)",
+        "seconds": 0.95
+      },
+      {
+        "group": "source-status.spec.ts",
+        "test": "visible missing data and operational limits · osm (injected response)",
+        "seconds": 0.774
+      },
+      {
+        "group": "source-status.spec.ts",
+        "test": "fallback origin and teaching boundaries visible (injected outage)",
+        "seconds": 1.045
+      },
+      {
+        "group": "studio.spec.ts",
+        "test": "verified DEM, replay, assessment, decision and signed audit",
+        "seconds": 3.16
+      },
+      {
+        "group": "studio.spec.ts",
+        "test": "3D terrain and seasonal annotation persist across refresh",
+        "seconds": 2.468
+      },
+      {
+        "group": "workbench.spec.ts",
+        "test": "dashboard loads a real API teaching snapshot and clearly labels its simulation",
+        "seconds": 0.644
+      },
+      {
+        "group": "workbench.spec.ts",
+        "test": "flight workspace sends the selected mission mode and planner to the API",
+        "seconds": 0.595
+      },
+      {
+        "group": "workbench.spec.ts",
+        "test": "flight workspace compares plans on the same teaching snapshot without starting a mission",
+        "seconds": 0.696
+      },
+      {
+        "group": "workbench.spec.ts",
+        "test": "workspaces and the terrain map remain available at phone width",
+        "seconds": 0.68
+      },
+      {
+        "group": "workbench.spec.ts",
+        "test": "a missing terrain grid keeps planning disabled",
+        "seconds": 0.442
+      },
+      {
+        "group": "workflow.spec.ts",
+        "test": "simulated alert carries the exact flight location and mission into manual review",
+        "seconds": 3.156
+      },
+      {
+        "group": "workflow.spec.ts",
+        "test": "forest observation changes the plan until the operator rules it out",
+        "seconds": 1.348
+      },
+      {
+        "group": "workflow.spec.ts",
+        "test": "interactive ablation exports all five groups and leaves the mission empty",
+        "seconds": 1.539
+      },
+      {
+        "group": "workflow.spec.ts",
+        "test": "two monthly observations of the same cell show priority change and missing evidence",
+        "seconds": 1.198
+      },
+      {
+        "group": "z-contract.spec.ts",
+        "test": "resource settings are visible at human review and the decision is traceable",
+        "seconds": 1.585
+      }
+    ]
+  },
+  "vitest": {
+    "startTime": 1797589263999,
+    "passed": 42,
+    "tests": [
+      {
+        "group": "agentDesk.test.ts",
+        "test": "call details preserve zero, negatives and explicit direct mode",
+        "status": "passed"
+      },
+      {
+        "group": "agentDesk.test.ts",
+        "test": "model fallback messages distinguish credentials from provider outages",
+        "status": "passed"
+      },
+      {
+        "group": "api.test.ts",
+        "test": "API contracts includes explicit unavailable sectors without inventing snapshots",
+        "status": "passed"
+      },
+      {
+        "group": "api.test.ts",
+        "test": "API contracts preserves API error details for teaching responses",
+        "status": "passed"
+      },
+      {
+        "group": "api.test.ts",
+        "test": "console overview API requests the current sector and snapshot and returns mission/incident data",
+        "status": "passed"
+      },
+      {
+        "group": "api.test.ts",
+        "test": "manual forest-health anomaly API uses the current sector and snapshot for list and review operations",
+        "status": "passed"
+      },
+      {
+        "group": "api.test.ts",
+        "test": "manual forest-health anomaly API patches edited manual anomaly fields within the selected scope",
+        "status": "passed"
+      },
+      {
+        "group": "api.test.ts",
+        "test": "manual forest-health anomaly API posts typed manual fields for record creation",
+        "status": "passed"
+      },
+      {
+        "group": "api.test.ts",
+        "test": "sends only the original seven fields to the opt-in R1 endpoint",
+        "status": "passed"
+      },
+      {
+        "group": "canvas.test.ts",
+        "test": "terrain canvas draws a risk grid when a canvas context is available",
+        "status": "passed"
+      },
+      {
+        "group": "canvas.test.ts",
+        "test": "terrain canvas omits disabled map layers and draws the selected map point",
+        "status": "passed"
+      },
+      {
+        "group": "canvas.test.ts",
+        "test": "terrain canvas draws route overlays without repainting the DEM canvas background",
+        "status": "passed"
+      },
+      {
+        "group": "canvas.test.ts",
+        "test": "terrain canvas draws provided DEM relief and roads without fire-point markers",
+        "status": "passed"
+      },
+      {
+        "group": "canvasTerrain.test.ts",
+        "test": "Canvas terrain fallback mounts a 2D canvas, draws the supplied DEM and disposes cleanly",
+        "status": "passed"
+      },
+      {
+        "group": "demTerrain.test.ts",
+        "test": "DEM terrain geometry keeps cruise height relative to sampled terrain elevation",
+        "status": "passed"
+      },
+      {
+        "group": "demTerrain.test.ts",
+        "test": "DEM terrain geometry builds indexed elevation vertices from supplied DEM values and bounds",
+        "status": "passed"
+      },
+      {
+        "group": "demTerrain.test.ts",
+        "test": "DEM terrain geometry keeps every flat DEM point at the supplied elevation even when teaching data is refined",
+        "status": "passed"
+      },
+      {
+        "group": "demTerrain.test.ts",
+        "test": "DEM terrain geometry preserves real relief and interpolates only inside the measured corners",
+        "status": "passed"
+      },
+      {
+        "group": "demTerrain.test.ts",
+        "test": "DEM terrain geometry returns no geometry when DEM values or geographic bounds are unavailable",
+        "status": "passed"
+      },
+      {
+        "group": "demTerrain.test.ts",
+        "test": "DEM terrain geometry signals Canvas fallback when the snapshot has no DEM grid",
+        "status": "passed"
+      },
+      {
+        "group": "demTerrain.test.ts",
+        "test": "DEM terrain geometry requires a real DEM unless an explicit teaching fixture is selected",
+        "status": "passed"
+      },
+      {
+        "group": "demTerrain.test.ts",
+        "test": "DEM terrain geometry models fixed-altitude ridge clearance and terrain-following GSD from DEM values",
+        "status": "passed"
+      },
+      {
+        "group": "demTerrain.test.ts",
+        "test": "uses the same local datum for high mountain mesh and sampled altitude",
+        "status": "passed"
+      },
+      {
+        "group": "fixedComparison.test.ts",
+        "test": "rising terrain describes loss of clearance and stops at the failing point",
+        "status": "passed"
+      },
+      {
+        "group": "fixedComparison.test.ts",
+        "test": "other guards, exact boundaries and incomplete profiles are not fixed-height failures",
+        "status": "passed"
+      },
+      {
+        "group": "probe.test.ts",
+        "test": "pairs a nonempty catalog and a validation response from one external origin",
+        "status": "passed"
+      },
+      {
+        "group": "probe.test.ts",
+        "test": "never credits scripts, local tabs, other origins, stale or incomplete requests",
+        "status": "passed"
+      },
+      {
+        "group": "riskEditor.test.ts",
+        "test": "clips a circular brush at edges, deduplicates overlapping strokes and restores locally",
+        "status": "passed"
+      },
+      {
+        "group": "riskEditor.test.ts",
+        "test": "addresses rectangular grids without transposing rows and columns",
+        "status": "passed"
+      },
+      {
+        "group": "riskEditor.test.ts",
+        "test": "shows high-risk cells at the server cutoff while keeping terrain visible",
+        "status": "passed"
+      },
+      {
+        "group": "routeProfile.test.ts",
+        "test": "distance-based flight profile tracks horizontal metres from base through return without bridging a corner",
+        "status": "passed"
+      },
+      {
+        "group": "routeProfile.test.ts",
+        "test": "distance-based flight profile never drops a sample or a narrow outage at a section boundary",
+        "status": "passed"
+      },
+      {
+        "group": "sourceStatus.test.ts",
+        "test": "marks the original time on fallback and does not present it as live",
+        "status": "passed"
+      },
+      {
+        "group": "sourceStatus.test.ts",
+        "test": "never treats absent or unavailable evidence as a current observation",
+        "status": "passed"
+      },
+      {
+        "group": "state.test.ts",
+        "test": "workbench state keeps missing values explicit",
+        "status": "passed"
+      },
+      {
+        "group": "state.test.ts",
+        "test": "workbench state starts in snapshot teaching mode",
+        "status": "passed"
+      },
+      {
+        "group": "stream.test.ts",
+        "test": "named SSE events reads named events, removes duplicates and closes on completion",
+        "status": "passed"
+      },
+      {
+        "group": "stream.test.ts",
+        "test": "named SSE events uses global SSE event ids across simultaneous aircraft",
+        "status": "passed"
+      },
+      {
+        "group": "stream.test.ts",
+        "test": "named SSE events shows an honest interruption warning instead of fabricating telemetry",
+        "status": "passed"
+      },
+      {
+        "group": "stream.test.ts",
+        "test": "retries silence and gaps, ignores old sockets, and stops once",
+        "status": "passed"
+      },
+      {
+        "group": "stream.test.ts",
+        "test": "closes on a simulated terminal error without accepting a later complete",
+        "status": "passed"
+      },
+      {
+        "group": "stream.test.ts",
+        "test": "rejects wrong mission, non-simulated data and premature completion before a single valid end",
+        "status": "passed"
+      }
+    ]
+  }
+}
